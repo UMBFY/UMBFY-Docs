@@ -1,6 +1,6 @@
 # Hub Packages
 
-**What it does.** Lists every installed UMBFY package with its status, version, update availability, licence state
+**What it does.** Lists registered UMBFY packages with their status, version, update availability, licence state
 and a link to its documentation.
 
 **When to use it.** After installing or upgrading a package, when a licence question comes up, or when the dashboard

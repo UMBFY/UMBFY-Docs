@@ -97,6 +97,11 @@ See [Configuration](configuration.md) and [Load-Balanced Setup](load-balanced-se
 - [Editing Awareness](editing-awareness.md)
 - [Load-Balanced Setup](load-balanced-setup.md)
 
+### Tutorials
+
+- [Coordinate edits with another editor](tutorials/coordinate-content-edits.md)
+- [Tutorial index](tutorials/README.md)
+
 ### Help
 
 - [Troubleshooting](troubleshooting.md)

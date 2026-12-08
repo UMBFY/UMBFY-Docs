@@ -110,6 +110,7 @@ guessing at usage it cannot see. Everything else works without it.
 
 ## Next
 
+- [Tutorials](tutorials/README.md) — find and save a review list for large images
 - [Configuration](configuration.md) — all 21 options
 - [Permissions](permissions.md) — start nodes and scoped totals
 - [FAQ](faq.md)

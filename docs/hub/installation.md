@@ -1,7 +1,8 @@
 # Hub Installation
 
-Hub is the UMBFY Backoffice section. Every other UMBFY package depends on it, so in most installations Hub arrives
-automatically and this page is a verification checklist rather than a separate install.
+Hub is the UMBFY Backoffice section. Some UMBFY packages install it as a dependency; others can be installed
+without Hub. If another package installs Hub for you, use this page as a verification checklist rather than a
+separate install.
 
 ## Requirements
 
@@ -22,8 +23,8 @@ See [Supported Umbraco versions](../getting-started/supported-umbraco-versions.m
 dotnet add package UMBFY.Umbraco.Hub
 ```
 
-If you are installing a feature package such as Content Guard, Collaboration or Media Order, install that instead —
-Hub comes with it as a dependency.
+If you are installing a feature package that lists Hub as a dependency, install that package instead — Hub comes
+with it.
 
 ## 2. Restart the site
 
@@ -56,7 +57,7 @@ to any group that needs it.
 
 1. Reload the Backoffice and confirm the **UMBFY** section appears.
 2. Open it. The **Dashboard** should load with health, updates and account tiles.
-3. Check the installed-packages table lists every UMBFY package you expect.
+3. Check that the installed-packages table lists the UMBFY packages that integrate with Hub.
 4. Open **Settings → About this installation** and note the Hub version and installation id.
 
 Time-based tiles reading **Not checked** at this point is expected — it means no UMBFY account is connected yet.
@@ -75,7 +76,8 @@ version. Check each package's release notes before a major upgrade.
 
 ## Uninstalling
 
-Uninstall feature packages first and `UMBFY.Umbraco.Hub` last, because the feature packages depend on it:
+Remove packages that depend on Hub first. Uninstall `UMBFY.Umbraco.Hub` only when no remaining installed package
+requires it:
 
 ```bash
 dotnet remove package UMBFY.Umbraco.Hub

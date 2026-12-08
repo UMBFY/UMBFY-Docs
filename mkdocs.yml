@@ -88,6 +88,9 @@ nav:
       - Packages: hub/packages.md
       - UMBFY Account: hub/account.md
       - Support and Feedback: hub/support-and-feedback.md
+      - Tutorials:
+          - Overview: hub/tutorials/README.md
+          - Review Package Health: hub/tutorials/review-package-health.md
       - Troubleshooting: hub/troubleshooting.md
       - FAQ: hub/faq.md
   - Content Guard:
@@ -118,6 +121,9 @@ nav:
       - Presence: collaboration/presence.md
       - Editing Awareness: collaboration/editing-awareness.md
       - Load-balanced Setup: collaboration/load-balanced-setup.md
+      - Tutorials:
+          - Overview: collaboration/tutorials/README.md
+          - Coordinate Content Edits: collaboration/tutorials/coordinate-content-edits.md
       - Troubleshooting: collaboration/troubleshooting.md
       - FAQ: collaboration/faq.md
   - Media Order:
@@ -134,6 +140,9 @@ nav:
       - Smart Media Picker: media-order/smart-media-picker.md
       - Insights: media-order/insights.md
       - Permissions: media-order/permissions.md
+      - Tutorials:
+          - Overview: media-order/tutorials/README.md
+          - Find Large Images: media-order/tutorials/find-large-images.md
       - Troubleshooting: media-order/troubleshooting.md
       - FAQ: media-order/faq.md
   - Environment Manager:
@@ -148,10 +157,37 @@ nav:
       - Recovery: environment-manager/recovery.md
       - Bootstrap: environment-manager/bootstrap.md
       - Deployments: environment-manager/deployments.md
+      - Tutorials:
+          - Overview: environment-manager/tutorials/README.md
+          - Promote Schema to Development: environment-manager/tutorials/promote-schema-to-development.md
       - Editions and Licensing: environment-manager/editions-and-licensing.md
       - Security: environment-manager/security.md
       - Troubleshooting: environment-manager/troubleshooting.md
       - FAQ: environment-manager/faq.md
+  - Starter Kit:
+      - Overview: starter-kit/README.md
+      - Installation: starter-kit/installation.md
+      - Quick Start: starter-kit/quick-start.md
+      - Configuration: starter-kit/configuration.md
+      - Starter Sites: starter-kit/starter-sites.md
+      - Themes and Block Grid: starter-kit/themes-and-block-grid.md
+      - Tutorials:
+          - Overview: starter-kit/tutorials/README.md
+          - Build First Website: starter-kit/tutorials/build-first-website.md
+      - Troubleshooting: starter-kit/troubleshooting.md
+      - FAQ: starter-kit/faq.md
+  - Property Rules:
+      - Overview: property-rules/README.md
+      - Installation: property-rules/installation.md
+      - Quick Start: property-rules/quick-start.md
+      - Configuration: property-rules/configuration.md
+      - Writing Rules: property-rules/writing-rules.md
+      - Publish Validation: property-rules/publish-validation.md
+      - Tutorials:
+          - Overview: property-rules/tutorials/README.md
+          - Conditional Link Fields: property-rules/tutorials/conditional-link-fields.md
+      - Troubleshooting: property-rules/troubleshooting.md
+      - FAQ: property-rules/faq.md
   - Support:
       - Reporting Issues: shared/reporting-issues.md
       - Diagnostics: shared/diagnostics.md

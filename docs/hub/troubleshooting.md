@@ -34,8 +34,8 @@ broken.
 
 ## Uninstalling UMBFY packages leaves Hub behind
 
-**Cause.** Hub is a dependency of every other UMBFY package, so it cannot be removed while one of them is still
-installed.
+**Cause.** One or more installed UMBFY packages may depend on Hub. Check their installation guides before removing
+Hub.
 
 **Fix.** Remove the feature packages first and `UMBFY.Umbraco.Hub` last.
 

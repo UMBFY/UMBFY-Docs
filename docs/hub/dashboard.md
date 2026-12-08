@@ -48,7 +48,7 @@ Each entry links to the place where the problem is fixed. An empty list is the g
 
 ## Installed packages
 
-Below the attention list, every installed UMBFY package appears in one table with its status and version. For the
+Below the attention list, Hub-integrated UMBFY packages appear in one table with their status and version. For the
 richer per-package view — update availability, licence state and documentation links — open
 [Packages](packages.md).
 

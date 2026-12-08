@@ -11,7 +11,7 @@
 | Node.js | Not required — compiled assets ship in the package |
 | Redis | Only for load-balanced installations |
 
-Installing Collaboration also installs [Hub](../hub/README.md), which every UMBFY package depends on.
+Installing Collaboration also installs [Hub](../hub/README.md) as a dependency.
 
 See [Supported Umbraco versions](../getting-started/supported-umbraco-versions.md) and
 [Compatibility](../shared/compatibility.md).
