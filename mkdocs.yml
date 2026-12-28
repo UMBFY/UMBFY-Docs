@@ -126,6 +126,7 @@ nav:
   - Build:
       - Starter Kit:
           - starter-kit/README.md
+          - Requirements: starter-kit/requirements.md
           - Installation: starter-kit/installation.md
           - Quick Start: starter-kit/quick-start.md
       - Build Your Site:

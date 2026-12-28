@@ -5,8 +5,7 @@ content.
 
 ## Before you begin
 
-Install UMBFY Starter Kit from the package source configured for your environment. Its package ID is
-`UMBFY.Umbraco.StarterKit`. After installation, start the site and open the Umbraco Backoffice.
+[Install Starter Kit](installation.md), start the site and sign in to the Backoffice.
 
 ## Option 1: Create a starter site
 
@@ -28,6 +27,8 @@ for the available kits and what to check after creation.
 6. Connect a domain if needed, then publish the website.
 
 The checklist reflects saved content and can be reopened later. A domain is optional.
+
+![The Getting Started tab on a new site, with a button to open Starter Sites](../assets/starter-kit/getting-started.jpg)
 
 ## Next
 
