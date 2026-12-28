@@ -1,0 +1,153 @@
+# Cards
+
+Cards with a picture, a short text and a link. Good for services, products and entry points to other pages.
+
+| | |
+| --- | --- |
+| **Find it under** | Add section or block → Features & Lists |
+| **Styles** | 7 |
+| **Licence** | Depends on your plan. Free to try on `localhost`. |
+
+## Add Cards
+
+1. Open a page and select **Add section or block**.
+2. Under **Features & Lists**, select **Cards**.
+3. On the **Content** tab, fill in the fields.
+4. On the **Settings** tab, choose a **Style**.
+5. Select **Create**, then **Save and publish**.
+
+## Styles
+
+The pictures use the [Studio theme](../themes/studio.md). Select one to see it in full.
+
+### Standard
+
+Balanced card layout.
+
+**Use it for:** Most cards.
+
+<div class="umbfy-shots" markdown>
+
+[![Standard on a desktop screen](../../assets/starter-kit/components/cards/standard-desktop.webp){ loading=lazy }](../../assets/starter-kit/components/cards/standard-desktop.webp)
+
+[![Standard on a phone](../../assets/starter-kit/components/cards/standard-phone.webp){ loading=lazy }](../../assets/starter-kit/components/cards/standard-phone.webp)
+
+</div>
+
+### Image Top
+
+Media above text.
+
+**Use it for:** Cards led by a photo.
+
+<div class="umbfy-shots" markdown>
+
+[![Image Top on a desktop screen](../../assets/starter-kit/components/cards/image-top-desktop.webp){ loading=lazy }](../../assets/starter-kit/components/cards/image-top-desktop.webp)
+
+[![Image Top on a phone](../../assets/starter-kit/components/cards/image-top-phone.webp){ loading=lazy }](../../assets/starter-kit/components/cards/image-top-phone.webp)
+
+</div>
+
+### Image Side
+
+Inset image beside the text on wide cards (two columns or fewer); on top when narrow.
+
+**Use it for:** One or two cards per row with a small picture.
+
+<div class="umbfy-shots" markdown>
+
+[![Image Side on a desktop screen](../../assets/starter-kit/components/cards/image-side-desktop.webp){ loading=lazy }](../../assets/starter-kit/components/cards/image-side-desktop.webp)
+
+[![Image Side on a phone](../../assets/starter-kit/components/cards/image-side-phone.webp){ loading=lazy }](../../assets/starter-kit/components/cards/image-side-phone.webp)
+
+</div>
+
+!!! tip
+    The picture sits beside the text only with two columns or fewer. Set **Columns** to 2.
+
+### Horizontal
+
+Image edge to edge beside the text on wide cards; on top when narrow.
+
+**Use it for:** One or two cards per row with a large picture.
+
+<div class="umbfy-shots" markdown>
+
+[![Horizontal on a desktop screen](../../assets/starter-kit/components/cards/horizontal-desktop.webp){ loading=lazy }](../../assets/starter-kit/components/cards/horizontal-desktop.webp)
+
+[![Horizontal on a phone](../../assets/starter-kit/components/cards/horizontal-phone.webp){ loading=lazy }](../../assets/starter-kit/components/cards/horizontal-phone.webp)
+
+</div>
+
+!!! tip
+    The picture sits beside the text only with two columns or fewer. Set **Columns** to 2.
+
+### Featured
+
+Emphasized first card.
+
+**Use it for:** One card that matters more than the rest.
+
+<div class="umbfy-shots" markdown>
+
+[![Featured on a desktop screen](../../assets/starter-kit/components/cards/featured-desktop.webp){ loading=lazy }](../../assets/starter-kit/components/cards/featured-desktop.webp)
+
+[![Featured on a phone](../../assets/starter-kit/components/cards/featured-phone.webp){ loading=lazy }](../../assets/starter-kit/components/cards/featured-phone.webp)
+
+</div>
+
+### Minimal
+
+Text-forward cards.
+
+**Use it for:** Cards without pictures.
+
+<div class="umbfy-shots" markdown>
+
+[![Minimal on a desktop screen](../../assets/starter-kit/components/cards/minimal-desktop.webp){ loading=lazy }](../../assets/starter-kit/components/cards/minimal-desktop.webp)
+
+[![Minimal on a phone](../../assets/starter-kit/components/cards/minimal-phone.webp){ loading=lazy }](../../assets/starter-kit/components/cards/minimal-phone.webp)
+
+</div>
+
+### Bento
+
+A tiled layout: a large lead card, a wide card and smaller tiles, repeating every six cards. Even cards on phones.
+
+**Use it for:** A home page with a more designed look.
+
+<div class="umbfy-shots" markdown>
+
+[![Bento on a desktop screen](../../assets/starter-kit/components/cards/bento-desktop.webp){ loading=lazy }](../../assets/starter-kit/components/cards/bento-desktop.webp)
+
+[![Bento on a phone](../../assets/starter-kit/components/cards/bento-phone.webp){ loading=lazy }](../../assets/starter-kit/components/cards/bento-phone.webp)
+
+</div>
+
+## Content
+
+| Field | What it does |
+| --- | --- |
+| Heading | The title of the block. Optional. |
+| Items | Each has a **Title**, **Description**, **Eyebrow**, **Badge**, **Image**, **Link**, **Icon** and **Buttons**. |
+| Columns | Cards per row on a desktop, 1 to 6. The default is 3. |
+| Buttons | Optional [buttons](buttons.md) under the block. |
+
+## Settings
+
+| Setting | What it does |
+| --- | --- |
+| Grid Layout | Columns, gap and alignment for desktop, tablet and phone. It overrides **Columns**. |
+| Gap | Space between the items. |
+
+The other settings, such as background, width and spacing, are the same for every block. See [settings every component has](shared-settings.md).
+
+## Tips and accessibility
+
+- **Use pictures of the same shape.**
+- **Give each card one link.**
+
+## Next
+
+- [Case Studies](case-studies.md)
+- [All components](README.md)

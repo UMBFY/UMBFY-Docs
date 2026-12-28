@@ -23,7 +23,6 @@ Serif headings, light warm backgrounds and a strong orange. Made for agencies, c
 | Used for | Colour |
 | --- | --- |
 | Buttons and links | <span class="umbfy-swatch" style="background:#C2410C"></span> `#C2410C` |
-| Buttons on hover | <span class="umbfy-swatch" style="background:#9A3412"></span> `#9A3412` |
 | Secondary | <span class="umbfy-swatch" style="background:#44403C"></span> `#44403C` |
 | Accent | <span class="umbfy-swatch" style="background:#0F766E"></span> `#0F766E` |
 | Page background | <span class="umbfy-swatch" style="background:#FAFAF7"></span> `#FAFAF7` |
@@ -44,10 +43,27 @@ No fonts are downloaded from other companies.
 **On an existing website:**
 
 1. Open **Content → Global Configuration → your website → Designs** and open your theme.
-2. On the **General** tab, under **Based on**, select **Studio**. This replaces the values on the other tabs.
+2. On the **General** tab, under **Based on**, select **Studio**.
 3. Select **Save and publish**.
 
 ![The General tab of a theme, with Studio selected](../../assets/starter-kit/themes/theme-general.webp)
+
+### Finish the design
+
+In 1.0.0-rc.1, selecting a design saves its colours and fonts, but not the choices below. They look selected already,
+but they are not saved. Select each one again, then publish.
+
+| Tab | Setting | Choose |
+| --- | --- | --- |
+| Headings → Base heading | Heading scale | Dramatic |
+| Buttons → Base button | Button corners | Square |
+| Effects | Corner radius | Sharp |
+| Effects | Shadows | None |
+
+The button choices are at the bottom of **Base button**, under **Every button on the site**. In **Base heading** and
+**Base button**, select **Save** before you close the panel.
+
+This isn't needed when you choose the theme for a new website.
 
 ## Change the colours
 
@@ -67,6 +83,6 @@ No fonts are downloaded from other companies.
 
 ## Next
 
-- [Themes and Block Grid](../themes-and-block-grid.md)
-- [Hero](../components/hero.md)
+- [All themes](README.md)
+- [All components](../components/README.md)
 - [Build your first website](../tutorials/build-first-website.md)

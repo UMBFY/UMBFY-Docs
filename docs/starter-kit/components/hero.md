@@ -24,7 +24,8 @@ at the top of a page.
 
 ## Styles
 
-The pictures use the [Studio theme](../themes/studio.md). Your website shows its own colours and fonts.
+The pictures use the [Studio theme](../themes/studio.md). Your website shows its own colours and fonts. Select
+a picture to see it in full.
 
 ### Centered Hero
 
@@ -34,9 +35,9 @@ The default. Text in the middle, with the media below it.
 
 <div class="umbfy-shots" markdown>
 
-![Centered Hero on a desktop screen](../../assets/starter-kit/hero/centered-desktop.webp){ loading=lazy }
+[![Centered Hero on a desktop screen](../../assets/starter-kit/hero/centered-desktop.webp){ loading=lazy }](../../assets/starter-kit/hero/centered-desktop.webp)
 
-![Centered Hero on a phone](../../assets/starter-kit/hero/centered-phone.webp){ loading=lazy }
+[![Centered Hero on a phone](../../assets/starter-kit/hero/centered-phone.webp){ loading=lazy }](../../assets/starter-kit/hero/centered-phone.webp)
 
 </div>
 
@@ -48,9 +49,9 @@ Text on the left, media on the right.
 
 <div class="umbfy-shots" markdown>
 
-![Split — Text Left on a desktop screen](../../assets/starter-kit/hero/split-left-desktop.webp){ loading=lazy }
+[![Split — Text Left on a desktop screen](../../assets/starter-kit/hero/split-left-desktop.webp){ loading=lazy }](../../assets/starter-kit/hero/split-left-desktop.webp)
 
-![Split — Text Left on a phone](../../assets/starter-kit/hero/split-left-phone.webp){ loading=lazy }
+[![Split — Text Left on a phone](../../assets/starter-kit/hero/split-left-phone.webp){ loading=lazy }](../../assets/starter-kit/hero/split-left-phone.webp)
 
 </div>
 
@@ -62,9 +63,9 @@ Media on the left, text on the right.
 
 <div class="umbfy-shots" markdown>
 
-![Split — Text Right on a desktop screen](../../assets/starter-kit/hero/split-right-desktop.webp){ loading=lazy }
+[![Split — Text Right on a desktop screen](../../assets/starter-kit/hero/split-right-desktop.webp){ loading=lazy }](../../assets/starter-kit/hero/split-right-desktop.webp)
 
-![Split — Text Right on a phone](../../assets/starter-kit/hero/split-right-phone.webp){ loading=lazy }
+[![Split — Text Right on a phone](../../assets/starter-kit/hero/split-right-phone.webp){ loading=lazy }](../../assets/starter-kit/hero/split-right-phone.webp)
 
 </div>
 
@@ -76,9 +77,9 @@ Text over a photo, which is darkened so the text stays readable.
 
 <div class="umbfy-shots" markdown>
 
-![Background Image on a desktop screen](../../assets/starter-kit/hero/background-desktop.webp){ loading=lazy }
+[![Background Image on a desktop screen](../../assets/starter-kit/hero/background-desktop.webp){ loading=lazy }](../../assets/starter-kit/hero/background-desktop.webp)
 
-![Background Image on a phone](../../assets/starter-kit/hero/background-phone.webp){ loading=lazy }
+[![Background Image on a phone](../../assets/starter-kit/hero/background-phone.webp){ loading=lazy }](../../assets/starter-kit/hero/background-phone.webp)
 
 </div>
 
@@ -97,9 +98,9 @@ A smaller heading with text and buttons only.
 
 <div class="umbfy-shots" markdown>
 
-![Minimal Hero on a desktop screen](../../assets/starter-kit/hero/minimal-desktop.webp){ loading=lazy }
+[![Minimal Hero on a desktop screen](../../assets/starter-kit/hero/minimal-desktop.webp){ loading=lazy }](../../assets/starter-kit/hero/minimal-desktop.webp)
 
-![Minimal Hero on a phone](../../assets/starter-kit/hero/minimal-phone.webp){ loading=lazy }
+[![Minimal Hero on a phone](../../assets/starter-kit/hero/minimal-phone.webp){ loading=lazy }](../../assets/starter-kit/hero/minimal-phone.webp)
 
 </div>
 
@@ -113,9 +114,9 @@ Text over a looping, muted video, with pause and sound buttons.
 
 <div class="umbfy-shots" markdown>
 
-![Video Background on a desktop screen](../../assets/starter-kit/hero/video-desktop.webp){ loading=lazy }
+[![Video Background on a desktop screen](../../assets/starter-kit/hero/video-desktop.webp){ loading=lazy }](../../assets/starter-kit/hero/video-desktop.webp)
 
-![Video Background on a phone](../../assets/starter-kit/hero/video-phone.webp){ loading=lazy }
+[![Video Background on a phone](../../assets/starter-kit/hero/video-phone.webp){ loading=lazy }](../../assets/starter-kit/hero/video-phone.webp)
 
 </div>
 
@@ -129,9 +130,9 @@ Text beside a picture in a phone frame.
 
 <div class="umbfy-shots" markdown>
 
-![App Mockup on a desktop screen](../../assets/starter-kit/hero/app-mock-desktop.webp){ loading=lazy }
+[![App Mockup on a desktop screen](../../assets/starter-kit/hero/app-mock-desktop.webp){ loading=lazy }](../../assets/starter-kit/hero/app-mock-desktop.webp)
 
-![App Mockup on a phone](../../assets/starter-kit/hero/app-mock-phone.webp){ loading=lazy }
+[![App Mockup on a phone](../../assets/starter-kit/hero/app-mock-phone.webp){ loading=lazy }](../../assets/starter-kit/hero/app-mock-phone.webp)
 
 </div>
 
@@ -145,9 +146,9 @@ Centred text above a wide picture or video.
 
 <div class="umbfy-shots" markdown>
 
-![Product Showcase on a desktop screen](../../assets/starter-kit/hero/showcase-desktop.webp){ loading=lazy }
+[![Product Showcase on a desktop screen](../../assets/starter-kit/hero/showcase-desktop.webp){ loading=lazy }](../../assets/starter-kit/hero/showcase-desktop.webp)
 
-![Product Showcase on a phone](../../assets/starter-kit/hero/showcase-phone.webp){ loading=lazy }
+[![Product Showcase on a phone](../../assets/starter-kit/hero/showcase-phone.webp){ loading=lazy }](../../assets/starter-kit/hero/showcase-phone.webp)
 
 </div>
 
@@ -159,9 +160,9 @@ Text beside a contact form or newsletter signup.
 
 <div class="umbfy-shots" markdown>
 
-![Split with Form on a desktop screen](../../assets/starter-kit/hero/split-form-desktop.webp){ loading=lazy }
+[![Split with Form on a desktop screen](../../assets/starter-kit/hero/split-form-desktop.webp){ loading=lazy }](../../assets/starter-kit/hero/split-form-desktop.webp)
 
-![Split with Form on a phone](../../assets/starter-kit/hero/split-form-phone.webp){ loading=lazy }
+[![Split with Form on a phone](../../assets/starter-kit/hero/split-form-phone.webp){ loading=lazy }](../../assets/starter-kit/hero/split-form-phone.webp)
 
 </div>
 
@@ -205,5 +206,6 @@ Add the form in **Content → Form**. Without one, the media is shown instead.
 
 ## Next
 
-- [Studio theme](../themes/studio.md)
+- [All components](README.md)
+- [Themes](../themes/README.md)
 - [Build your first website](../tutorials/build-first-website.md)

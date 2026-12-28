@@ -7,7 +7,7 @@ Starter Kit lets editors set a visual theme for a website and build pages from r
 1. Open the website's settings under **Content → Global Configuration**.
 2. On the **Design** tab, choose the theme for the site.
 3. To change the theme itself, open it under **Designs**. Each tab holds one part, such as **Colours**, **Fonts** or
-   **Buttons**. See [Studio](themes/studio.md) for an example.
+   **Buttons**. See [Themes](themes/README.md).
 4. Publish the theme and website changes when they are ready.
 
 A page can use a theme selected for that page; otherwise it inherits the nearest site or parent-page theme. Themes
@@ -32,6 +32,7 @@ content; add components within the layout's available areas.
 
 ## Related guides
 
-- [Hero](components/hero.md) — every style of the opening section, with pictures.
+- [Components](components/README.md) — every block and style, with pictures.
+- [Themes](themes/README.md) — the ready themes, and how to change one.
 - [Starter Sites](starter-sites.md) — begin with a complete editable website.
 - [Quick Start](quick-start.md) — the initial website setup checklist.

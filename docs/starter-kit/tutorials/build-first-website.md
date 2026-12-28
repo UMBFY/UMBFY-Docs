@@ -100,6 +100,6 @@ On a SQLite database, this can happen when the Backoffice is open in a second ta
 
 ## Next
 
-- [Hero](../components/hero.md): every style, with pictures
-- [Studio theme](../themes/studio.md): what it looks like and how to change it
+- [Components](../components/README.md): every block and style, with pictures
+- [Themes](../themes/README.md): what they look like and how to change one
 - [Configuration](../configuration.md)
