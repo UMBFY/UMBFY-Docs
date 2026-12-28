@@ -30,7 +30,7 @@ If connectivity is not ready, stop and follow [Environments](../environments.md)
 ## Expected result
 
 The deployment history records the plan, approval, execution, and verification outcome. Only the selected schema
-items are in scope; content and media are not synchronized.
+items are in scope; for content and media, see [Push and Pull Content](../push-and-pull.md).
 
 ## If something goes wrong
 

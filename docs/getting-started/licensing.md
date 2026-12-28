@@ -20,7 +20,7 @@ Licences are checked on your own server. A network problem never removes a licen
 ### What is included without a licence
 
 Sections, columns, images and spacers, Text, Hero, the contact form, search results, the Neutral look and the Blank
-website. Header and footer items are always included too.
+website. Header and footer items are always included too, except the phone bottom bar.
 
 Other blocks, looks, starter sites and modules depend on your plan. If a plan does not include a block that is already
 on a page, visitors no longer see it. The content is kept and comes back when the plan includes it.

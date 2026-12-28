@@ -73,7 +73,7 @@ This is also why a plan can stop being executable — see
 
 - Both environments must have the package installed and connectivity proven. See
   [Environments](environments.md).
-- Comparison reads schema only. A difference in content is not reported, because content is out of scope.
+- Comparison reads schema only. To see content differences, start a [push or pull](push-and-pull.md).
 - Large schemas take longer to snapshot. If a comparison times out against a distant peer, raise
   `ConnectionTimeoutSeconds` — see [Configuration](configuration.md#connectiontimeoutseconds).
 

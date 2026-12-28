@@ -7,6 +7,9 @@
 **Required permissions.** A user group with the permission to deploy. People can only send or replace items within
 their own start nodes.
 
+**On the other site.** To push, it must allow inbound deployments, which are off by default, and you need its deploy
+key. To pull, its read key is enough. See [Configuration](configuration.md).
+
 ## Step-by-step
 
 1. Open the menu of the item and choose **Push to…** or **Pull from…**.
