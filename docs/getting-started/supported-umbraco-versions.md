@@ -9,7 +9,8 @@ Every UMBFY package on NuGet has the same requirements:
 | Node.js | Not needed |
 
 !!! warning "Umbraco 19 is not supported yet"
-    The packages accept Umbraco versions from 17.0.0 up to, but not including, 19.0.0.
+    `dotnet new install Umbraco.Templates` gives you Umbraco 19 unless you name a version, for example
+    `Umbraco.Templates::18.4.0`.
 
 For what Umbraco itself needs, such as the database and hosting, see Umbraco's own
 [requirements](https://docs.umbraco.com/umbraco-cms/get-started/installation/requirements).

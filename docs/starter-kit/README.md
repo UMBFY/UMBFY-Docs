@@ -25,6 +25,7 @@ Services. You can edit the resulting content in the Backoffice like other Umbrac
 
 ## Setup and help
 
+- [Requirements](requirements.md)
 - [Installation](installation.md)
 - [Configuration](configuration.md)
 - [Troubleshooting](troubleshooting.md)
@@ -32,8 +33,7 @@ Services. You can edit the resulting content in the Backoffice like other Umbrac
 
 ## Compatibility
 
-The package documentation lists Umbraco CMS 17.x and 18.x as supported. For shared installation guidance, see
-[Getting Started](../getting-started/installation.md) and [Supported Umbraco Versions](../getting-started/supported-umbraco-versions.md).
+Umbraco 17 and 18. See [Requirements](requirements.md).
 
 ## Support
 
