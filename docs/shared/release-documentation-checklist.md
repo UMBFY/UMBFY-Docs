@@ -1,3 +1,8 @@
+---
+search:
+  exclude: true
+---
+
 # UMBFY Release Documentation Checklist
 
 Use this checklist for every package release that changes customer-facing behavior.

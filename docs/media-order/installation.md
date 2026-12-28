@@ -1,5 +1,8 @@
 # Media Order Installation
 
+!!! warning "These pages describe version 2.0"
+    Version 2.0 is not on NuGet yet. The current release is `0.1.1`, which does not have every feature described here.
+
 ## Requirements
 
 | | |
@@ -12,7 +15,7 @@
 | Options section | `UMBFY:MediaOrder` |
 | Node.js | Not required |
 
-Installing Media Order also installs [Hub](../hub/README.md). [Content Guard](../content-guard/README.md) is
+[Hub](../hub/README.md) is not needed for release `0.1.1`. [Content Guard](../content-guard/README.md) is
 **optional** — see [below](#content-guard-is-optional).
 
 ## 1. Install the package

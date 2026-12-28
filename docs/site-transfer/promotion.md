@@ -5,20 +5,20 @@ approval gate and a recorded execution.
 
 **When to use it.** Whenever schema must move between environments in a way you can audit afterwards.
 
-**Where to find it.** **Environment Manager → Sync & Deploy**, which walks the whole flow in four steps:
+**Where to find it.** **Site Transfer → Sync & Deploy**, which walks the whole flow in four steps:
 **1. Select**, **2. Compare**, **3. Review**, **4. Deploy**. History is under **Activity**.
 
-**Required permissions.** The Environment Manager section. Approving a plan is a deliberate, recorded act.
+**Required permissions.** The Site Transfer section. Approving a plan is a deliberate, recorded act.
 
 **Edition.** Professional and above.
 
 ## Screenshots
 
-![The Sync & Deploy wizard with its four steps: 1. Select, 2. Compare, 3. Review, 4. Deploy](../assets/environment-manager/sync-deploy.png)
+![The Sync & Deploy wizard with its four steps: 1. Select, 2. Compare, 3. Review, 4. Deploy](../assets/site-transfer/sync-deploy.png)
 
 ## Deny-by-default
 
-There is exactly one path by which Environment Manager changes schema on a destination:
+There is exactly one path by which Site Transfer changes schema on a destination:
 
 ```text
 Compare → Plan → Approve → Execute → Verify → (Recover)
@@ -84,7 +84,7 @@ you have a schema change you cannot account for.
 
 ## Limitations
 
-- Schema only. Content, media, binaries and database restore are out of scope.
+- This flow covers schema. For content and media, see [Push and Pull Content](push-and-pull.md).
 - Both ends need the package at the same version.
 - Promotion requires proven connectivity — see [Environments](environments.md).
 

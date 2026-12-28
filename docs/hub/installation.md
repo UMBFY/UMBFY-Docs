@@ -10,7 +10,7 @@ separate install.
 | --- | --- |
 | NuGet package | `UMBFY.Umbraco.Hub` |
 | Umbraco | 17.x and 18.x (`[17.0.0,19.0.0)`) |
-| Depends on | `UMBFY.Umbraco.Shared` `[1.1.0,2.0.0)` |
+| Depends on | `UMBFY.Umbraco.Shared` `[1.2.0,2.0.0)` |
 | Backoffice assets | `/App_Plugins/UMBFY.Hub/` |
 | Node.js | Not required — compiled assets ship in the package |
 

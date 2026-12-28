@@ -1,3 +1,8 @@
+---
+search:
+  exclude: true
+---
+
 # UMBFY Package Documentation Standard
 
 Every UMBFY package must follow the same documentation structure so customers do not have to relearn where information lives.

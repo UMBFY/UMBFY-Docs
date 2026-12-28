@@ -1,3 +1,7 @@
+---
+title: Content Guard
+---
+
 <section class="umbfy-product-hero">
   <span class="umbfy-product-hero__eyebrow">UMBFY PACKAGE · CONTENT SAFETY</span>
   <h1>Content Guard</h1>
@@ -86,6 +90,9 @@ Shows inbound and outbound relationships, bounded dependency depth, and risk cla
 [Read the Impact guide →](impact.md)
 
 ## Editions
+
+!!! note "Editions start with the next release"
+    The current release on NuGet, `1.0.2`, does not separate features by edition.
 
 | Edition | What you get |
 | --- | --- |

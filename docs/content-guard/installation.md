@@ -10,7 +10,7 @@
 | Options section | `UMBFY:ContentGuard` |
 | Node.js | Not required — compiled assets ship in the package |
 
-Installing Content Guard also installs [Hub](../hub/README.md) as a dependency.
+[Hub](../hub/README.md) is optional: the release on NuGet works without it.
 
 See [Supported Umbraco versions](../getting-started/supported-umbraco-versions.md) and
 [Compatibility](../shared/compatibility.md) before installing or upgrading.
@@ -88,7 +88,7 @@ dotnet remove package UMBFY.Umbraco.ContentGuard
 Removing the package removes the guards and the views. Content is untouched — Content Guard never modifies content,
 it only reads it and reports.
 
-Uninstall `UMBFY.Umbraco.Hub` last, if you are removing UMBFY packages entirely.
+If Hub is installed too, uninstall it last.
 
 ## Next
 

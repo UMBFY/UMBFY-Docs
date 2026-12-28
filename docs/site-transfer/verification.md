@@ -5,7 +5,7 @@ what the plan said it would do.
 
 **When to use it.** After **every** execution. A promotion is not complete until it has verified.
 
-**Where to find it.** The deployment record for the run, under **Environment Manager → Activity**.
+**Where to find it.** The deployment record for the run, under **Site Transfer → Activity**.
 
 **Edition.** Professional and above.
 
@@ -48,7 +48,7 @@ still looking.
 
 ## Limitations
 
-- Verification covers the managed schema types Environment Manager moves. It is not a general site health check.
+- Verification covers the managed schema types Site Transfer moves. It is not a general site health check.
 - It confirms schema state, not editorial correctness. Schema that matches the plan may still be the wrong schema.
 
 ## Related

@@ -1,0 +1,315 @@
+/* UMBFY documentation theme for Material for MkDocs.
+   Order: tokens, header and tabs, navigation, content, components, home page, focus. */
+
+/* ---- tokens ---- */
+
+:root {
+  --umbfy-navy: #0b1020;
+  --umbfy-violet: #6657f7;
+  --umbfy-violet-strong: #5847f3;
+  --umbfy-cyan: #3bc8d4;
+  --umbfy-ink: #101828;
+  --umbfy-copy: #344054;
+  --umbfy-muted: #5d6779;
+  --umbfy-border: #e4e7ec;
+  --umbfy-soft: #f8f9fc;
+  --umbfy-card: #fff;
+  --umbfy-tint: rgba(102, 87, 247, .08);
+  --umbfy-radius: .5rem;
+}
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--umbfy-navy);
+  --md-accent-fg-color: var(--umbfy-violet);
+  --md-typeset-a-color: var(--umbfy-violet-strong);
+}
+
+/* The attribute is repeated to outrank Material's own dark link colour. */
+[data-md-color-scheme="slate"][data-md-color-scheme] {
+  --md-primary-fg-color: var(--umbfy-navy);
+  --md-accent-fg-color: #a79fff;
+  --md-typeset-a-color: #a79fff;
+  --md-default-bg-color: #0c1220;
+  --umbfy-violet-strong: #a79fff;
+  --umbfy-ink: #f4f6fb;
+  --umbfy-copy: #c4cad6;
+  --umbfy-muted: #9aa3b5;
+  --umbfy-border: #283044;
+  --umbfy-soft: #141b2b;
+  --umbfy-card: #111827;
+  --umbfy-tint: rgba(167, 159, 255, .12);
+}
+
+/* ---- header and category tabs ---- */
+
+.md-grid {
+  max-width: 76rem;
+}
+
+.md-header,
+.md-tabs {
+  background: var(--umbfy-navy);
+}
+
+.md-header__title {
+  font-weight: 700;
+}
+
+.md-header__button.md-logo img {
+  border-radius: 6px;
+}
+
+.md-tabs__link {
+  font-size: .75rem;
+  font-weight: 600;
+  opacity: .78;
+}
+
+.md-tabs__item--active .md-tabs__link {
+  opacity: 1;
+}
+
+.md-tabs__item--active {
+  box-shadow: inset 0 -3px var(--umbfy-cyan);
+}
+
+/* ---- navigation ---- */
+
+.md-nav__item .md-nav__link--active {
+  color: var(--umbfy-violet-strong);
+  font-weight: 600;
+}
+
+/* Group labels look the same whether or not they link to an overview page. */
+@media screen and (min-width: 76.25em) {
+  .md-nav__item--section > .md-nav__link {
+    color: var(--umbfy-ink);
+  }
+}
+
+/* ---- content ---- */
+
+.md-typeset {
+  color: var(--umbfy-copy);
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  color: var(--umbfy-ink);
+  font-weight: 700;
+  letter-spacing: -.015em;
+}
+
+.md-typeset h1 {
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+  line-height: 1.2;
+}
+
+.md-typeset h2 {
+  font-size: 1.25rem;
+}
+
+.md-typeset h3 {
+  font-size: 1rem;
+}
+
+.md-typeset table:not([class]) {
+  border: 1px solid var(--umbfy-border);
+  border-radius: var(--umbfy-radius);
+}
+
+.md-typeset table:not([class]) th {
+  background: var(--umbfy-soft);
+  color: var(--umbfy-ink);
+}
+
+/* Two-column fact tables are written with an empty header row. */
+.md-typeset table:not([class]) thead:not(:has(th:not(:empty))) {
+  display: none;
+}
+
+.md-typeset pre > code {
+  border-radius: var(--umbfy-radius);
+}
+
+.md-typeset .admonition,
+.md-typeset details {
+  border-width: 1px;
+  border-radius: var(--umbfy-radius);
+  box-shadow: none;
+}
+
+.md-content .md-typeset img:not(.twemoji) {
+  border: 1px solid var(--umbfy-border);
+  border-radius: var(--umbfy-radius);
+}
+
+/* ---- components used by the package pages ---- */
+
+.md-typeset .grid.cards > ul > li,
+.md-typeset .umbfy-doc-card {
+  border: 1px solid var(--umbfy-border);
+  border-radius: var(--umbfy-radius);
+  background: var(--umbfy-card);
+  transition: border-color .15s, box-shadow .15s;
+}
+
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ul > li:focus-within,
+.md-typeset .umbfy-doc-card:hover {
+  border-color: var(--umbfy-violet);
+  box-shadow: 0 4px 16px var(--umbfy-tint);
+}
+
+/* The card's link covers the whole card. */
+.md-typeset .grid.cards > ul > li {
+  position: relative;
+}
+
+.md-typeset .grid.cards > ul > li a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.md-typeset .umbfy-icon {
+  margin-inline-start: 0;
+}
+
+.md-typeset .umbfy-icon svg {
+  width: 1.6rem;
+  height: 1.6rem;
+  fill: var(--umbfy-violet-strong);
+}
+
+.umbfy-doc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: .6rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.md-typeset .umbfy-doc-card {
+  display: block;
+  padding: .8rem;
+  color: var(--umbfy-muted);
+}
+
+.umbfy-doc-card strong {
+  display: block;
+  margin-bottom: .2rem;
+  color: var(--umbfy-violet-strong);
+}
+
+.umbfy-product-hero {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--umbfy-border);
+}
+
+.umbfy-product-hero__eyebrow {
+  color: var(--umbfy-violet-strong);
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+
+.md-typeset .umbfy-product-hero h1 {
+  margin: .3rem 0 .6rem;
+}
+
+.umbfy-product-hero p {
+  font-size: .9rem;
+}
+
+.umbfy-product-meta,
+.umbfy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin-top: .8rem;
+}
+
+.umbfy-product-meta span {
+  padding: .1rem .5rem;
+  border-radius: 1rem;
+  background: var(--umbfy-tint);
+  color: var(--umbfy-violet-strong);
+  font-size: .62rem;
+  font-weight: 600;
+}
+
+.md-typeset .umbfy-btn {
+  padding: .45rem .9rem;
+  border: 1px solid var(--umbfy-border);
+  border-radius: var(--umbfy-radius);
+  color: var(--umbfy-ink);
+  font-size: .72rem;
+  font-weight: 600;
+}
+
+.md-typeset .umbfy-btn:hover {
+  border-color: var(--umbfy-violet);
+}
+
+.md-typeset .umbfy-btn--primary {
+  border-color: #5847f3;
+  background: #5847f3;
+  color: #fff;
+}
+
+/* ---- home page ---- */
+
+.umbfy-home {
+  max-width: 52rem;
+  margin-inline: auto;
+}
+
+.umbfy-home > h1 + p {
+  color: var(--umbfy-muted);
+  font-size: .95rem;
+}
+
+.md-typeset .umbfy-next ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .umbfy-next ul li {
+  margin: 0 0 .5rem;
+}
+
+.md-typeset .umbfy-next a {
+  display: block;
+  padding: .7rem .9rem;
+  border: 1px solid var(--umbfy-border);
+  border-radius: var(--umbfy-radius);
+  color: var(--umbfy-muted);
+}
+
+.md-typeset .umbfy-next a:hover {
+  border-color: var(--umbfy-violet);
+}
+
+.md-typeset .umbfy-next strong {
+  display: block;
+  color: var(--umbfy-violet-strong);
+}
+
+/* ---- footer and focus ---- */
+
+.md-footer,
+.md-footer-meta {
+  background: var(--umbfy-navy);
+}
+
+.md-typeset a:focus-visible,
+.md-nav__link:focus-visible,
+.md-tabs__link:focus-visible {
+  outline: 2px solid var(--umbfy-cyan);
+  outline-offset: 2px;
+}

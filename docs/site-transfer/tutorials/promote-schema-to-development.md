@@ -1,20 +1,20 @@
 # Promote a schema change to Development
 
 This walkthrough moves a selected schema change from a source environment to a Development destination. Start with
-non-production environments; Environment Manager changes schema, not content or media.
+non-production environments; Site Transfer changes schema, not content or media.
 
 ## Before you begin
 
-- Environment Manager is installed and configured on both sites.
+- Site Transfer is installed and configured on both sites.
 - Each site has the correct environment identity and type.
 - The destination's API key is configured and the peer connection has been tested.
-- Your user can access the Environment Manager section.
+- Your user can access the Site Transfer section.
 
 If connectivity is not ready, stop and follow [Environments](../environments.md) before continuing.
 
 ## Compare and prepare the change
 
-1. On the source site, open **Environment Manager → Sync & Deploy**.
+1. On the source site, open **Site Transfer → Sync & Deploy**.
 2. In **1. Select**, choose the source and Development destination.
 3. In **2. Compare**, review the differences and any dependencies included with the selected schema items.
 4. In **3. Review**, select only the changes intended for Development and read the plan before proceeding.
