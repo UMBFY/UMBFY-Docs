@@ -28,7 +28,7 @@ This guide was tested on new sites with Umbraco 17.9.0 and 18.4.0 on SQLite, and
 
 - **[Hub](../hub/README.md)**, which adds the **UMBFY** section to the Backoffice.
 - Document types, data types and blocks for building websites. They are created when the site starts.
-- Database tables for themes, form submissions and newsletter sign-ups.
+- Two database tables, for form submissions and newsletter sign-ups.
 
 Installing it does not create pages. You choose when to [create a website](starter-sites.md).
 

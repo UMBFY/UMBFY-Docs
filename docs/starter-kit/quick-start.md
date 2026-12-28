@@ -28,6 +28,8 @@ for the available kits and what to check after creation.
 
 The checklist reflects saved content and can be reopened later. A domain is optional.
 
+![The Getting Started tab on a new site, with a button to open Starter Sites](../assets/starter-kit/getting-started.jpg)
+
 ## Next
 
 - [Tutorials](tutorials/README.md) — build and personalize your first website.
