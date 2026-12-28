@@ -18,6 +18,8 @@ ordinary Umbraco content.
 | [Quick Start](quick-start.md) | Set up a website and choose a first-page workflow. |
 | [Starter Sites](starter-sites.md) | Create a website from a ready-to-edit blueprint. |
 | [Themes and Block Grid](themes-and-block-grid.md) | Choose a visual theme and build pages from components. |
+| [Components](components/README.md) | See every block and style on a desktop and a phone. |
+| [Themes](themes/README.md) | See the ready themes and change one. |
 | [Tutorials](tutorials/README.md) | Create a site and prepare its first page. |
 
 Starter sites include Blank Website, Agency & Studio, SaaS & Product, Local Business, and Consultant & Professional

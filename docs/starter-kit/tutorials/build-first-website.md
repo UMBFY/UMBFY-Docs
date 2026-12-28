@@ -56,6 +56,10 @@ Start with these two:
 - **Colours:** **Global Configuration → your website → Designs → your theme → Colours**. Open a palette, select
   **Use this palette**, then **Save and publish**.
 
+!!! warning "Known issue in 1.0.0-rc.1"
+    The first time you save a theme, it can lose its corners, shadows and similar choices. See
+    [Change a theme](../themes/README.md#change-a-theme).
+
 ## 5. Change the home page
 
 1. In the content tree, open your website's home page.
@@ -100,6 +104,6 @@ On a SQLite database, this can happen when the Backoffice is open in a second ta
 
 ## Next
 
-- [Hero](../components/hero.md): every style, with pictures
-- [Studio theme](../themes/studio.md): what it looks like and how to change it
+- [Components](../components/README.md): every block and style, with pictures
+- [Themes](../themes/README.md): what they look like and how to change one
 - [Configuration](../configuration.md)

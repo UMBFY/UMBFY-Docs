@@ -134,9 +134,63 @@ nav:
           - Themes and Block Grid: starter-kit/themes-and-block-grid.md
           - Configuration: starter-kit/configuration.md
       - Themes:
+          - starter-kit/themes/README.md
+          - Neutral: starter-kit/themes/neutral.md
           - Studio: starter-kit/themes/studio.md
+          - Launch: starter-kit/themes/launch.md
+          - Harbor: starter-kit/themes/harbor.md
+          - Advisor: starter-kit/themes/advisor.md
+          - More Designs: starter-kit/themes/more-designs.md
       - Components:
-          - Hero: starter-kit/components/hero.md
+          - starter-kit/components/README.md
+          - Layout:
+              - Sections and Columns: starter-kit/components/sections-and-columns.md
+              - Spacer: starter-kit/components/spacer.md
+          - Navigation:
+              - Header: starter-kit/components/header.md
+              - Menu: starter-kit/components/menu.md
+              - Footer: starter-kit/components/footer.md
+              - Breadcrumbs: starter-kit/components/breadcrumbs.md
+              - Buttons: starter-kit/components/buttons.md
+              - Logo and Social Links: starter-kit/components/logo-and-social-links.md
+          - Heroes:
+              - Hero: starter-kit/components/hero.md
+          - Content:
+              - Text: starter-kit/components/text.md
+              - Text + Image: starter-kit/components/text-image.md
+              - Image: starter-kit/components/image.md
+              - FAQ: starter-kit/components/faq.md
+              - Tabs: starter-kit/components/tabs.md
+              - Schedule: starter-kit/components/schedule.md
+              - Code Block: starter-kit/components/code-block.md
+              - Search Results: starter-kit/components/search-results.md
+          - Features & Lists:
+              - Features: starter-kit/components/features.md
+              - Icon List: starter-kit/components/icon-list.md
+              - Process: starter-kit/components/process.md
+              - Cards: starter-kit/components/cards.md
+              - Case Studies: starter-kit/components/case-studies.md
+              - Page Listing: starter-kit/components/page-listing.md
+              - Site Map: starter-kit/components/site-map.md
+          - Social Proof:
+              - Testimonials: starter-kit/components/testimonials.md
+              - Statistics: starter-kit/components/statistics.md
+              - Logos: starter-kit/components/logos.md
+              - Team: starter-kit/components/team.md
+          - Calls to Action and Forms:
+              - Call to Action: starter-kit/components/call-to-action.md
+              - Pricing: starter-kit/components/pricing.md
+              - Countdown: starter-kit/components/countdown.md
+              - Contact Form: starter-kit/components/contact-form.md
+              - Newsletter Signup: starter-kit/components/newsletter-signup.md
+          - Media:
+              - Gallery: starter-kit/components/gallery.md
+              - Video: starter-kit/components/video.md
+              - Map & Location: starter-kit/components/map-location.md
+              - Safe Embed: starter-kit/components/safe-embed.md
+              - HTML Embed: starter-kit/components/html-embed.md
+              - Instagram Feed: starter-kit/components/instagram-feed.md
+          - Settings Every Component Has: starter-kit/components/shared-settings.md
       - Tutorials:
           - starter-kit/tutorials/README.md
           - Build Your First Website: starter-kit/tutorials/build-first-website.md
