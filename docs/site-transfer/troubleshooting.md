@@ -1,4 +1,4 @@
-# Environment Manager Troubleshooting
+# Site Transfer Troubleshooting
 
 ## Test connection fails
 
@@ -24,7 +24,7 @@ for a distant peer with a large schema.
 
 **Cause.** The site is on the **Free** edition, or there is no usable licence.
 
-**Fix.** Open **Environment Manager → Settings** and check the reported edition and granted capabilities. Remember
+**Fix.** Open **Site Transfer → Settings** and check the reported edition and granted capabilities. Remember
 that a Hub outage never grants paid access — if Hub is unreachable and the site has no activated signed licence, it
 is on Free, correctly.
 
@@ -72,11 +72,11 @@ Note the inverse mistake too: all nodes of one load-balanced site must **share**
 **Fix.** All nodes of one logical environment share one identity. That also fixes promotion targeting, which the
 split identities would have broken.
 
-## The Environment Manager section does not appear
+## The Site Transfer section does not appear
 
 **Cause.** The section is not granted to your user group.
 
-**Fix.** **Users → Groups →** your group **→ Sections →** tick **Environment Manager → Save**, then reload the
+**Fix.** **Users → Groups →** your group **→ Sections →** tick **Site Transfer → Save**, then reload the
 Backoffice.
 
 ## Comparison times out

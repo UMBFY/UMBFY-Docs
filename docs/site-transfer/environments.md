@@ -2,18 +2,18 @@
 
 **What it does.** Registers the other Umbraco environments this site can talk to, and proves connectivity to them.
 
-**When to use it.** Once per peer, when you first set Environment Manager up, and again whenever a URL or API key
+**When to use it.** Once per peer, when you first set Site Transfer up, and again whenever a URL or API key
 changes.
 
-**Where to find it.** **Environment Manager → Environments**.
+**Where to find it.** **Site Transfer → Environments**.
 
-**Required permissions.** The Environment Manager section. Registering peers is an operations task.
+**Required permissions.** The Site Transfer section. Registering peers is an operations task.
 
 **Edition.** Free — registering environments and running connection diagnostics needs no licence.
 
 ## Screenshots
 
-![The Environments tab listing configured environments with their type, health and snapshot state](../assets/environment-manager/environments.png)
+![The Environments tab listing configured environments with their type, health and snapshot state](../assets/site-transfer/environments.png)
 
 ## Environment types
 
@@ -31,7 +31,7 @@ execute against it.
 
 ## Step-by-step: register a peer
 
-1. Open **Environment Manager → Environments**.
+1. Open **Site Transfer → Environments**.
 2. Choose **Add**.
 3. Enter the peer's URL. HTTPS is required unless the peer is localhost and `AllowHttpForLocalhost` is enabled
    there.
@@ -44,11 +44,11 @@ A setup wizard walks you through the first peer.
 
 ## Understanding the result
 
-A successful connection test means: the peer is reachable, it is running Environment Manager, the protocol versions
+A successful connection test means: the peer is reachable, it is running Site Transfer, the protocol versions
 are compatible, and the API key was accepted. Only then can that peer take part in a comparison or receive a
 promotion.
 
-A failed test is a hard stop by design. Environment Manager will not attempt a promotion against a peer whose
+A failed test is a hard stop by design. Site Transfer will not attempt a promotion against a peer whose
 connectivity has not been proven.
 
 ## Identity rules that matter
@@ -61,7 +61,7 @@ connectivity has not been proven.
 
 ## Cluster awareness
 
-On a multi-node site with a shared database, Environment Manager is aware that it is one of several nodes and fences
+On a multi-node site with a shared database, Site Transfer is aware that it is one of several nodes and fences
 operations accordingly, so two nodes do not execute the same promotion. Multi-node support is architectural and was
 exercised against a disposable Docker cluster; live cloud certification is not claimed.
 

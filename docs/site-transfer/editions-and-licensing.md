@@ -17,13 +17,13 @@ Paid capabilities require a valid signed licence, or a usable Hub-reported licen
 
 ## Screenshots
 
-![Environment Manager settings, where a signed licence envelope is activated and the edition reported](../assets/environment-manager/settings.png)
+![Site Transfer settings, where a signed licence envelope is activated and the edition reported](../assets/site-transfer/settings.png)
 
 ## Activating a licence
 
 **Required permissions.** Backoffice **administrator**.
 
-1. Open **Environment Manager → Settings**.
+1. Open **Site Transfer → Settings**.
 2. Paste the signed licence envelope JSON.
 3. Activate.
 4. Confirm the reported edition and granted capabilities.
@@ -70,7 +70,7 @@ See [Security](security.md).
 
 ## Checking your current state
 
-**Environment Manager → Settings** reports the active edition and the capabilities it grants. If a paid action is
+**Site Transfer → Settings** reports the active edition and the capabilities it grants. If a paid action is
 refused, check there first — the usual answer is that the site is on Free, or the licence is not usable.
 
 ## Test keys

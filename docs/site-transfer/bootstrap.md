@@ -6,7 +6,7 @@ operation, instead of promoting difference by difference.
 **When to use it.** Setting up a brand-new environment — a fresh Development, Staging or disaster-recovery site —
 that should start from an existing environment's schema.
 
-**Where to find it.** **Environment Manager → Sync & Deploy**. Bootstrap is reached from the deploy flow rather
+**Where to find it.** **Site Transfer → Sync & Deploy**. Bootstrap is reached from the deploy flow rather
 than a tab of its own.
 
 **Edition.** Professional and above.
@@ -25,7 +25,7 @@ operation, with dependencies handled.
 1. Confirm both environments are registered and connectivity is proven — see [Environments](environments.md).
 2. Confirm the destination really is near-empty. Bootstrap is not the tool for a destination that already carries
    schema you care about.
-3. Open **Environment Manager → Sync & Deploy**.
+3. Open **Site Transfer → Sync & Deploy**.
 4. Choose the source environment and the destination.
 5. Review what will be established.
 6. Execute.
@@ -43,14 +43,14 @@ From that point on, keep the two environments aligned with ordinary
 
 - **Not** on an established environment. For one that already has schema, compare and promote the differences —
   that way you see and approve exactly what changes.
-- **Not** as a content migration. Content and media are out of scope; a bootstrapped site has schema and no
-  content.
+- **Not** as a content migration. Bootstrap copies schema only; use [Push and Pull Content](push-and-pull.md) for
+  content and media.
 - **Not** as a backup mechanism. It is a one-directional establish from a snapshot, not a restore point.
 
 ## Limitations
 
 - The destination must have the package installed, configured with its own identity, and be reachable.
-- Schema only. See [What it moves](README.md#what-it-moves).
+- Bootstrap copies schema only. See [What it moves](README.md#what-it-moves).
 
 ## Related
 

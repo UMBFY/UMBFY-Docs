@@ -1,21 +1,21 @@
-# Environment Manager Quick Start
+# Site Transfer Quick Start
 
 This runs one real schema promotion from a local site to a development site. Do it in that direction first —
 not into Staging, and certainly not into Production.
 
-**Before you start:** the package installed and configured on **both** sites, and the Environment Manager section
+**Before you start:** the package installed and configured on **both** sites, and the Site Transfer section
 granted to your user group. See [Installation](installation.md) and [Configuration](configuration.md).
 
 ## 1. Confirm each site knows who it is
 
-On each site, open **Environment Manager → Overview** and confirm it reports the `LocalIdentity` and
+On each site, open **Site Transfer → Overview** and confirm it reports the `LocalIdentity` and
 `LocalEnvironmentType` you configured. A site that reports the wrong identity will be targeted wrongly later.
 
 ## 2. Register the peer
 
 On the source site:
 
-1. **Environment Manager → Environments → Add**.
+1. **Site Transfer → Environments → Add**.
 2. Enter the destination's URL and its identity.
 3. Supply the API key the destination accepts — that is the destination's `RemoteApiKey`.
 4. Save.
@@ -31,7 +31,7 @@ Nothing can be promoted until connectivity is proven. If this fails, stop here a
 
 ## 4. Compare
 
-**Compare**, choosing the source and the destination. Environment Manager takes a schema snapshot of each and shows
+**Compare**, choosing the source and the destination. Site Transfer takes a schema snapshot of each and shows
 you the differences — Document Types, Element Types, Data Types, Templates, Dictionary items and Languages.
 
 Read the differences before selecting anything. Dependency mapping shows what a given change pulls in with it, so

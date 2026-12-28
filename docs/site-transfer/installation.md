@@ -1,14 +1,14 @@
-# Environment Manager Installation
+# Site Transfer Installation
 
 ## Requirements
 
 | | |
 | --- | --- |
-| NuGet package | `UMBFY.Umbraco.EnvironmentManager` |
+| NuGet package | `UMBFY.Umbraco.SiteTransfer` |
 | Current version | `1.0.0-rc.1` (release candidate) |
 | Umbraco | 17.x and 18.x (`[17.0.0,19.0.0)`) |
-| Backoffice assets | `/App_Plugins/UMBFY.EnvironmentManager/` |
-| Options section | `UMBFY:EnvironmentManager` |
+| Backoffice assets | `/App_Plugins/UMBFY.SiteTransfer/` |
+| Options section | `UMBFY:SiteTransfer` |
 | Node.js | Not required |
 
 !!! warning "Release candidate"
@@ -18,7 +18,7 @@
 ## 1. Install on every environment
 
 ```bash
-dotnet add package UMBFY.Umbraco.EnvironmentManager --version 1.0.0-rc.1
+dotnet add package UMBFY.Umbraco.SiteTransfer --version 1.0.0-rc.1
 ```
 
 Install it on **both ends** of any promotion — the source environment and the destination environment. An
@@ -30,7 +30,7 @@ environment without the package cannot take part in a comparison or receive a pr
 dotnet run
 ```
 
-Package migrations create the Environment Manager storage on first start. Let the site finish starting before using
+Package migrations create the Site Transfer storage on first start. Let the site finish starting before using
 the section.
 
 ## 3. Configure each site's identity
@@ -41,7 +41,7 @@ minimum configuration is:
 ```json
 {
   "UMBFY": {
-    "EnvironmentManager": {
+    "SiteTransfer": {
       "Enabled": true,
       "LocalIdentity": "ENV-LOCAL-001",
       "LocalEnvironmentType": "Local",
@@ -61,15 +61,15 @@ See [Configuration](configuration.md) for every option and its default.
 
 ## 4. Grant the section to a user group
 
-Environment Manager installs its own Backoffice section. Like any Umbraco section it is invisible until granted:
+Site Transfer installs its own Backoffice section. Like any Umbraco section it is invisible until granted:
 
-**Users → Groups →** the group **→ Sections →** tick **Environment Manager → Save**.
+**Users → Groups →** the group **→ Sections →** tick **Site Transfer → Save**.
 
 Schema promotion is an operations task. Grant this section deliberately rather than to every editor group.
 
 ## 5. Verify the installation
 
-1. Reload the Backoffice and open **Environment Manager**.
+1. Reload the Backoffice and open **Site Transfer**.
 2. The dashboard should load and report this site's own identity and environment type.
 3. Confirm the identity matches the `LocalIdentity` you configured.
 4. Run the connection diagnostics for this site.
@@ -87,7 +87,7 @@ can be promoted until connectivity is proven.
 Follow the normal NuGet flow and restart so migrations run:
 
 ```bash
-dotnet add package UMBFY.Umbraco.EnvironmentManager --version <version>
+dotnet add package UMBFY.Umbraco.SiteTransfer --version <version>
 ```
 
 Upgrade **all** environments in a promotion chain to the same version before using them together. Mixed versions
@@ -98,7 +98,7 @@ Check the release notes before upgrading, and see [Versioning](../shared/version
 ## Uninstalling
 
 ```bash
-dotnet remove package UMBFY.Umbraco.EnvironmentManager
+dotnet remove package UMBFY.Umbraco.SiteTransfer
 ```
 
 Removing the package removes the section. Schema that has already been promoted stays in place — it is ordinary

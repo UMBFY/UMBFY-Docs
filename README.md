@@ -43,11 +43,11 @@ Improve media-library sorting, organization, metadata visibility, and upload wor
 
 [Documentation](https://docs.umbfy.com/media-order/)
 
-### UMBFY Environment Manager
+### UMBFY Site Transfer
 
-Compare Umbraco schema between environments and use guided promotion, verification, and recovery workflows.
+Push and pull schema, content and media between Umbraco sites, with previews, approvals and rollback. Release candidate.
 
-[Documentation](https://docs.umbfy.com/environment-manager/)
+[Documentation](https://docs.umbfy.com/site-transfer/)
 
 ### UMBFY Starter Kit
 

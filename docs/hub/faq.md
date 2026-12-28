@@ -35,7 +35,7 @@ No. Licences are verified offline. An outage never revokes a valid licence — a
 paid access.
 
 **How do I uninstall cleanly?**
-Remove the feature packages first and `UMBFY.Umbraco.Hub` last, because they depend on it.
+Remove the feature packages first and `UMBFY.Umbraco.Hub` last, because some of them depend on it.
 
 **Where do I report a bug?**
 From **UMBFY → Support** in the Backoffice, or on the public

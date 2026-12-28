@@ -54,7 +54,7 @@ offline, so a connected account is a convenience rather than a runtime dependenc
 - clearing a licence returns that package to its free capabilities
 
 For a package that accepts a signed licence directly, see that package's documentation — for example
-[Environment Manager editions and licensing](../environment-manager/editions-and-licensing.md).
+[Site Transfer editions and licensing](../site-transfer/editions-and-licensing.md).
 
 ## Privacy
 

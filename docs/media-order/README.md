@@ -1,3 +1,7 @@
+---
+title: Media Order
+---
+
 <section class="umbfy-product-hero">
   <span class="umbfy-product-hero__eyebrow">UMBFY PACKAGE · MEDIA PRODUCTIVITY</span>
   <h1>Media Order</h1>
@@ -13,6 +17,9 @@
     <a class="umbfy-btn umbfy-btn--ghost" href="quick-start/">Quick start</a>
   </div>
 </section>
+
+!!! warning "These pages describe version 2.0"
+    Version 2.0 is not on NuGet yet. The current release is `0.1.1`, which does not have every feature described here.
 
 It **adds to** the Media section. It does not replace Umbraco's Media tree, its upload pipeline, or its permissions
 model — and a media item created by Media Order is an ordinary Umbraco media item.

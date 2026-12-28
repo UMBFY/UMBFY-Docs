@@ -1,4 +1,4 @@
-# Environment Manager Tutorials
+# Site Transfer Tutorials
 
 Use the promotion walkthrough for an end-to-end schema change. Review the linked feature guides before working
 with a production destination.

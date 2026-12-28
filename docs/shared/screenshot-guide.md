@@ -1,3 +1,8 @@
+---
+search:
+  exclude: true
+---
+
 # UMBFY Screenshot Guide
 
 Screenshots are part of the product documentation and should be reproducible, current, and useful rather than decorative.

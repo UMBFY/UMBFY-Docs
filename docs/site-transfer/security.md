@@ -1,6 +1,6 @@
 # Security
 
-Environment Manager mutates schema on real environments and talks to other sites over the network. Both of those
+Site Transfer mutates schema on real environments and talks to other sites over the network. Both of those
 deserve to be set up deliberately.
 
 ## Two different credentials
@@ -8,7 +8,7 @@ deserve to be set up deliberately.
 | Credential | What it is for | Where it lives |
 | --- | --- | --- |
 | **Signed licence** (or Hub-reported licence) | Which *product features* you may use | Activated in the Backoffice |
-| **Environment API key** (`RemoteApiKey`) | Authenticating Environment Manager calls *between your own Umbraco sites* | Secrets / environment variables |
+| **Environment API key** (`RemoteApiKey`) | Authenticating Site Transfer calls *between your own Umbraco sites* | Secrets / environment variables |
 
 Activating a licence does not grant remote access. Rotating an API key does not change your entitlements. See
 [Editions and Licensing](editions-and-licensing.md).
@@ -54,7 +54,7 @@ environment as Staging to avoid the friction — the label is what the extra con
 
 ## Permissions
 
-- The Environment Manager section is granted through standard Umbraco user-group section security. Grant it
+- The Site Transfer section is granted through standard Umbraco user-group section security. Grant it
   deliberately; schema promotion is an operations task, not an editorial one.
 - Licence activation requires a Backoffice **administrator**.
 - Plan approval is a recorded act, attributable to whoever performed it.

@@ -1,7 +1,11 @@
+---
+title: Site Transfer
+---
+
 <section class="umbfy-product-hero">
-  <span class="umbfy-product-hero__eyebrow">UMBFY PACKAGE · SCHEMA OPERATIONS</span>
-  <h1>Environment Manager</h1>
-  <p>Compare Umbraco schema between environments, plan a promotion, have it approved, execute it and verify the result afterwards — with deny-by-default mutation and a full audit trail.</p>
+  <span class="umbfy-product-hero__eyebrow">UMBFY PACKAGE · DEPLOYMENT</span>
+  <h1>Site Transfer</h1>
+  <p>Push and pull schema, content and media between your Umbraco sites. Compare, preview, approve, deploy and verify, and roll back if you need to.</p>
   <div class="umbfy-product-meta">
     <span>Umbraco 17</span>
     <span>Umbraco 18</span>
@@ -9,15 +13,15 @@
     <span>Deny-by-default mutation</span>
   </div>
   <div class="umbfy-actions">
-    <a class="umbfy-btn umbfy-btn--primary" href="installation/">Install Environment Manager</a>
+    <a class="umbfy-btn umbfy-btn--primary" href="installation/">Install Site Transfer</a>
     <a class="umbfy-btn umbfy-btn--ghost" href="quick-start/">Quick start</a>
   </div>
 </section>
 
 !!! warning "Release candidate — `1.0.0-rc.1`"
-    Environment Manager is release-candidate packaging. It is not published to nuget.org and claims neither
-    Marketplace approval nor live cloud certification. It **mutates schema on real environments**: exercise it
-    between Local and Development before you point it at anything that matters.
+    Site Transfer is release-candidate packaging. It is not published to nuget.org and claims neither
+    Marketplace approval nor live cloud certification. It **changes real environments**: try it between Local and
+    Development before you point it at anything that matters. It was called **Environment Manager** before.
 
 ## Start here
 
@@ -42,12 +46,14 @@
 
 ## Screenshots
 
-![The Environment Manager Overview: environment and operation counts, a Needs Attention tile, configured environments and recent activity](../assets/environment-manager/overview.png)
+![The Site Transfer Overview: environment and operation counts, a Needs Attention tile, configured environments and recent activity](../assets/site-transfer/overview.png)
 
 A fresh installation opens with **Setup is incomplete — complete the guided wizard before promoting** and an
 **Open setup** action. That is the expected first-run state, not a fault.
 
 ## What it moves
+
+**Content and media**, from the menu of the item. See [Push and Pull Content](push-and-pull.md).
 
 Umbraco **schema**, specifically:
 
@@ -60,9 +66,8 @@ Umbraco **schema**, specifically:
 
 ### What it deliberately does not do
 
-Content and media sync, application or NuGet deployment, and database backup or restore are all **out of scope**.
-Environment Manager moves schema only. Treating it as a content-deployment tool will disappoint you; treating it as
-a schema-promotion tool with an audit trail will not.
+It does not deploy application code or NuGet packages, and it does not back up or restore databases. Members, users,
+hostnames and media types are not moved either.
 
 ## The safety model
 
@@ -83,6 +88,12 @@ carries stronger acknowledgements than the others.
 Register Local, Development, Staging and Production peers, then prove connectivity before anything can be promoted.
 
 [Read the Environments guide &rarr;](environments.md)
+
+### Push and pull content
+
+Send a page, media item or document type to another environment, or fetch one, straight from its menu.
+
+[Read the Push and Pull guide &rarr;](push-and-pull.md)
 
 ### Compare and drift
 
@@ -141,7 +152,7 @@ environment, not four.
 ## Install
 
 ```bash
-dotnet add package UMBFY.Umbraco.EnvironmentManager --version 1.0.0-rc.1
+dotnet add package UMBFY.Umbraco.SiteTransfer --version 1.0.0-rc.1
 ```
 
 Install it on **both** ends of any promotion. No Node.js is required. See
@@ -154,7 +165,7 @@ A recurring source of confusion worth stating up front:
 | Credential | What it is for |
 | --- | --- |
 | **Signed licence** (or a Hub-reported licence) | Which *product features* you may use |
-| **Environment API key** | Authenticating Environment Manager calls *between your own Umbraco sites* |
+| **Environment API key** | Authenticating Site Transfer calls *between your own Umbraco sites* |
 
 Activating a licence does not grant remote access. Rotating an API key does not change your entitlements.
 

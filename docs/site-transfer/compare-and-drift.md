@@ -5,16 +5,16 @@ detects drift against what you expected.
 
 **When to use it.** Before planning any promotion, and as a routine check that environments have not diverged.
 
-**Where to find it.** **Environment Manager → Sync & Deploy**, step **2. Compare**. An environment card on
+**Where to find it.** **Site Transfer → Sync & Deploy**, step **2. Compare**. An environment card on
 **Overview** or **Environments** also has a **Compare** action.
 
-**Required permissions.** The Environment Manager section.
+**Required permissions.** The Site Transfer section.
 
 **Edition.** Free — snapshots, compare and basic drift need no licence.
 
 ## Screenshots
 
-![Sync & Deploy step 2, Compare Environments: choose Source and Target, then compare their latest snapshots](../assets/environment-manager/sync-deploy.png)
+![Sync & Deploy step 2, Compare Environments: choose Source and Target, then compare their latest snapshots](../assets/site-transfer/sync-deploy.png)
 
 Comparison is read-only — the screen states that it never changes Source or Target — and the planner blocks
 selecting the same environment on both sides.
@@ -32,7 +32,7 @@ selecting the same environment on both sides.
 
 ## Step-by-step
 
-1. Open **Environment Manager → Sync & Deploy**.
+1. Open **Site Transfer → Sync & Deploy**.
 2. Choose the **source** environment and the **destination** environment.
 3. Run the comparison. Both ends are snapshotted.
 4. Read the differences before selecting anything.
@@ -73,7 +73,7 @@ This is also why a plan can stop being executable — see
 
 - Both environments must have the package installed and connectivity proven. See
   [Environments](environments.md).
-- Comparison reads schema only. A difference in content is not reported, because content is out of scope.
+- Comparison reads schema only. To see content differences, start a [push or pull](push-and-pull.md).
 - Large schemas take longer to snapshot. If a comparison times out against a distant peer, raise
   `ConnectionTimeoutSeconds` — see [Configuration](configuration.md#connectiontimeoutseconds).
 
