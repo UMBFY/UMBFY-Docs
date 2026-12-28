@@ -313,3 +313,49 @@
   outline: 2px solid var(--umbfy-cyan);
   outline-offset: 2px;
 }
+
+/* ---- component and theme pages ---- */
+
+/* A desktop and a phone picture of the same thing, side by side. */
+.umbfy-shots {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 1fr);
+  gap: .8rem;
+  align-items: start;
+  margin: 1em 0;
+}
+
+.umbfy-shots p {
+  margin: 0;
+}
+
+.md-content .md-typeset .umbfy-shots img,
+.md-content .md-typeset img.umbfy-tall {
+  display: block;
+  max-height: 24rem;
+  object-fit: cover;
+  object-position: top;
+}
+
+.umbfy-shots img {
+  width: 100%;
+}
+
+.md-content .md-typeset img.umbfy-tall {
+  max-height: none;
+}
+
+.md-content .md-typeset img.umbfy-phone {
+  width: 100%;
+  max-width: 16rem;
+}
+
+.umbfy-swatch {
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  margin-right: .3em;
+  border: 1px solid var(--umbfy-border);
+  border-radius: 3px;
+  vertical-align: text-bottom;
+}
