@@ -56,6 +56,10 @@ Start with these two:
 - **Colours:** **Global Configuration → your website → Designs → your theme → Colours**. Open a palette, select
   **Use this palette**, then **Save and publish**.
 
+!!! warning "Known issue in 1.0.0-rc.1"
+    The first time you save a theme, it can lose its corners, shadows and similar choices. See
+    [Change a theme](../themes/README.md#change-a-theme).
+
 ## 5. Change the home page
 
 1. In the content tree, open your website's home page.

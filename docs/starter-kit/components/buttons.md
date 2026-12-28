@@ -41,6 +41,10 @@ Buttons stand next to each other on a desktop. On phones they stack.
 2. Go to the **Buttons** tab and open **Base button**. Change its colours, corners and text.
 3. Select **Save** in the panel, then **Save and publish**.
 
+!!! warning "Known issue in 1.0.0-rc.1"
+    The first time you save a theme, it can lose its corners, shadows and similar choices. See
+    [Change a theme](../themes/README.md#change-a-theme).
+
 To add another look, select **New button style**. You can then pick it on any button.
 
 ## Tips and accessibility

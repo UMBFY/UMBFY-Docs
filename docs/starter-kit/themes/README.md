@@ -20,6 +20,10 @@ There are six [more designs](more-designs.md) in the theme editor.
 
 Open **Content → Global Configuration → your website → Designs** and open your theme. Each tab holds one part.
 
+!!! warning "Known issue in 1.0.0-rc.1"
+    The first time you save a theme in the editor, it can lose its corners, shadows, heading size and similar choices.
+    Before you publish, follow **Finish the design** on the page of your theme. Neutral is not affected.
+
 | Tab | What you change |
 | --- | --- |
 | General | The design to start from, and dark mode. |

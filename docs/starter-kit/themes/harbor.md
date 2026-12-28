@@ -49,7 +49,7 @@ No fonts are downloaded from other companies.
 
 ### Finish the design
 
-In 1.0.0-rc.1, selecting a design saves its colours and fonts, but not the choices below. They look selected already, but they are not saved. Select each one again, then publish.
+In 1.0.0-rc.1, saving a theme in the editor keeps its colours and fonts, but loses the choices below. This also happens to the theme of a new website, the first time you save it. The choices look selected, but they are not saved. Select each one again, then publish. You only need to do this once per theme.
 
 | Tab | Setting | Choose |
 | --- | --- | --- |
@@ -58,8 +58,6 @@ In 1.0.0-rc.1, selecting a design saves its colours and fonts, but not the choic
 | Effects | Corner radius | Rounded |
 
 The button choices are at the bottom of **Base button**, under **Every button on the site**. In **Base heading** and **Base button**, select **Save** before you close the panel.
-
-This isn't needed when you choose the theme for a new website.
 
 ## Next
 

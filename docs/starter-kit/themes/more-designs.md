@@ -9,7 +9,7 @@ Six more designs for your theme. They are not on the Starter Sites screen, but y
 3. Set the choices listed with that design below.
 4. Select **Save and publish**.
 
-In 1.0.0-rc.1, selecting a design saves its colours and fonts, but not the other choices. They look selected already, so select each one again.
+In 1.0.0-rc.1, selecting a design saves its colours and fonts, but not the other choices. They look selected already, so select each one again. Do this each time you select another design.
 
 The button choices are at the bottom of **Base button**, under **Every button on the site**. In **Base heading** and **Base button**, select **Save** before you close the panel.
 
