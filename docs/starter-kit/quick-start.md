@@ -10,7 +10,7 @@ content.
 ## Option 1: Create a starter site
 
 1. Open **Content → Starter Sites**.
-2. Choose a kit and a theme, enter a site name, and optionally enter its domain.
+2. Choose a kit and a theme, then enter a site name and the address you use now, such as `localhost:5018`, as its domain.
 3. Select **Create website**.
 4. Open the new website and edit its pages, blocks, navigation, and settings as needed.
 
@@ -24,9 +24,9 @@ for the available kits and what to check after creation.
 3. Open that website's settings under **Content → Global Configuration** and add its name and logo.
 4. Choose a theme, set up the header, footer, and main menu, then add a block to the home page.
 5. Add **Page** items beneath the home page and build them with **Add section or block**.
-6. Connect a domain if needed, then publish the website.
+6. Add the address you use under the home page's **… → Culture and Hostnames**, then publish the website.
 
-The checklist reflects saved content and can be reopened later. A domain is optional.
+The checklist reflects saved content and can be reopened later.
 
 ![The Getting Started tab on a new site, with a button to open Starter Sites](../assets/starter-kit/getting-started.jpg)
 

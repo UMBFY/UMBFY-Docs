@@ -1,44 +1,105 @@
-# Build your first Starter Kit website
+# Build your first website
 
-Create a complete site from a blueprint, then use the Getting Started checklist to personalize its content and design.
+Create a complete website from a starter site, change its look and add a page of your own. The steps are the same on
+Umbraco 17 and 18.
 
-## Before you begin
+You need Starter Kit [installed](../installation.md) and an administrator account.
 
-- Starter Kit is installed; see [Installation](../installation.md).
-- Your user can create websites. Creating a starter site is an administrator action.
-- If you plan to use a custom domain, have the intended hostname ready.
+![The finished website: a header, a large heading with two buttons, and a photo](../../assets/starter-kit/first-website-home.webp)
 
-## Create the site
+## 1. Choose a starter site
 
-1. Open **Content → Starter Sites**.
-2. Choose a kit that fits the site, then choose a theme.
-3. Enter a site name and optionally its domain.
-4. Select **Create website**.
-5. Open the created website in the content tree. The import creates a new site; it does not replace existing sites.
+Open **Content → Starter Sites** and pick the one closest to your business. This tutorial uses **Agency & Studio**.
 
-## Personalize the website
+| Starter site | Made for | Pages |
+| --- | --- | --- |
+| Blank Website | Building your own design | 8 |
+| Agency & Studio | Agencies, studios, freelancers | 18 |
+| Consultant & Professional Services | Advisors, accountants, law firms | 15 |
+| Local Business | Clinics, salons, trades | 15 |
+| SaaS & Product | Software and apps | 13 |
 
-1. Open **Content → Getting Started** and select the new website.
-2. Follow the checklist to set the company name and logo, choose the look, and configure the menu, header, and footer.
-3. Open the Home item and replace the sample copy and media with your own.
-4. Add or edit page content using **Add section or block** in the Block Grid property.
-5. Publish the changes when ready. If a domain was assigned, browse using that hostname.
+Then choose a theme. The recommended one is already selected, and you can change it later.
 
-## Expected result
+!!! note "Licence"
+    On `localhost` you can use everything. On a live domain, **Blank Website** and the **Neutral** theme are always
+    included; the other starter sites and themes depend on your plan.
 
-The new site has editable pages and blocks, and the checklist reflects its saved setup. A domain is optional; the
-checklist identifies it as optional as well.
+## 2. Name the website
 
-## If the site or page is not as expected
+1. Enter a **Site name**.
+2. In **Domain**, enter the address you use now, including the port. For example, if the Backoffice is at
+   `https://localhost:5018/umbraco`, enter `localhost:5018`.
+3. Keep **Include the Component Showcase** ticked. It adds a page for every component, so you can see them all in your
+   own colours.
 
-- If the site shown at the hostname is not the one you created, check the domain assigned to the website. See
-  [Starter Sites](../starter-sites.md).
-- If a checklist step still appears incomplete, save and publish the content it checks, then use **Check again**.
-- If a block appears unstyled, confirm the site's theme is selected and published; see
-  [Themes and Block Grid](../themes-and-block-grid.md).
+![The name and domain fields, with localhost:5018 as the domain](../../assets/starter-kit/first-website-name.webp)
+
+!!! warning "Do not leave Domain empty"
+    In version 1.0.0-rc.1 the home address shows **Page not found** when the website has no domain. If you already
+    created it, see [The home page shows Page not found](#the-home-page-shows-page-not-found).
+
+## 3. Create it
+
+Select **Create website** and wait for **Your website is ready**. This usually takes less than half a minute.
+
+Open your address, such as `https://localhost:5018`, in a new tab. You now have a working website with pages, images,
+a menu, a footer and a contact form.
+
+## 4. Make it yours
+
+Open **Content → Getting Started**. It lists what is left to do, and each step has a button that opens the right place.
+
+Start with these two:
+
+- **Company name and logo:** **Global Configuration → your website → Company**.
+- **Colours:** **Global Configuration → your website → Designs → your theme → Colours**. Open a palette, select
+  **Use this palette**, then **Save and publish**.
+
+## 5. Change the home page
+
+1. In the content tree, open your website's home page.
+2. Select the first block, **Hero**.
+3. Change the heading, the description and the buttons, then select **Update**.
+4. Select **Save and publish** and refresh the website.
+
+## 6. Add a page
+
+1. Next to your website in the content tree, select **+** and choose **Page**.
+2. Enter a name, such as *Summer campaign*.
+3. Select **Add section or block**, then **Hero**.
+4. Write a heading. Under **Heading options**, set **HTML tag** to **H1**, because this is the page's main heading.
+5. Open **Settings** and choose a style, such as **Split — Text Left**.
+6. Select **Create**, then **Save and publish**.
+
+The page is added to the website's menu automatically.
+
+## Before you go live
+
+- Add your real domain: open the home page, then **… → Culture and Hostnames → Add new hostname**.
+- Remove the showcase: open **Content → Getting Started**. Next to **Component Showcase**, select **Remove**, then
+  **Remove the showcase**. Your own pages are kept.
+
+## If something goes wrong
+
+### The home page shows Page not found
+
+The website has no domain for the address you are using.
+
+1. Open the home page of your website in the content tree.
+2. Select **…** next to its name, then **Culture and Hostnames**.
+3. Open the arrow next to **Add new hostname** and select **Add current hostname**.
+4. Select **Save** and refresh the website.
+
+![Culture and Hostnames, with the Add current hostname option open](../../assets/starter-kit/culture-and-hostnames.webp)
+
+### The showcase was not created
+
+On a SQLite database, this can happen when the Backoffice is open in a second tab. Close the other tab, open
+**Content → Getting Started** and select **Install missing pages** or **Install Component Showcase**, whichever is shown.
 
 ## Next
 
+- [Hero](../components/hero.md): every style, with pictures
+- [Studio theme](../themes/studio.md): what it looks like and how to change it
 - [Configuration](../configuration.md)
-- [Starter Sites](../starter-sites.md)
-- [Troubleshooting](../troubleshooting.md)

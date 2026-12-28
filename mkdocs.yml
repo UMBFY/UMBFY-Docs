@@ -133,6 +133,10 @@ nav:
           - Starter Sites: starter-kit/starter-sites.md
           - Themes and Block Grid: starter-kit/themes-and-block-grid.md
           - Configuration: starter-kit/configuration.md
+      - Themes:
+          - Studio: starter-kit/themes/studio.md
+      - Components:
+          - Hero: starter-kit/components/hero.md
       - Tutorials:
           - starter-kit/tutorials/README.md
           - Build Your First Website: starter-kit/tutorials/build-first-website.md
