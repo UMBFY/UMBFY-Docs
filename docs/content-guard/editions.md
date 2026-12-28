@@ -1,5 +1,8 @@
 # Content Guard Editions
 
+!!! note "Editions start with the next release"
+    The current release on NuGet, `1.0.2`, does not separate features by edition.
+
 | Edition | What you get |
 | --- | --- |
 | **Free** | [Where Used](where-used.md), and [Safe Delete](safe-delete.md) in `Warn` mode — you always see what references an item before you change it |

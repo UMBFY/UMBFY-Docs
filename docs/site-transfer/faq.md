@@ -1,8 +1,8 @@
-# Environment Manager FAQ
+# Site Transfer FAQ
 
 **Does it sync content and media?**
-No. Environment Manager moves **schema** only — Document Types, Element Types, Data Types, Templates, Dictionary
-items and Languages. Content, media, application deployment and database restore are all out of scope.
+Yes. Use **Push to…** or **Pull from…** in the menu of a page or media item. See
+[Push and Pull Content](push-and-pull.md). Application deployment and database restore are out of scope.
 
 **Do I need it installed on every environment?**
 On both ends of any promotion, yes, at the same version. An environment without the package cannot be compared or

@@ -7,7 +7,7 @@ ordinary Umbraco content.
 ## What you can do
 
 - Start with an editable website blueprint from **Content → Starter Sites**.
-- Build pages with more than 40 Block Grid components, including layout, content, and marketing blocks.
+- Build pages from Block Grid components for layout, content, media and marketing.
 - Choose a site theme and adjust its colours, typography, spacing, and other design settings.
 - Use the **Content → Getting Started** checklist to see which setup steps remain for a website.
 

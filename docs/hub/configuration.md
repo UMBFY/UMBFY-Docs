@@ -84,7 +84,7 @@ For the configuration of a specific package, see that package's own documentatio
 - [Content Guard configuration](../content-guard/configuration.md)
 - [Collaboration configuration](../collaboration/configuration.md)
 - [Media Order configuration](../media-order/configuration.md)
-- [Environment Manager configuration](../environment-manager/configuration.md)
+- [Site Transfer configuration](../site-transfer/configuration.md)
 
 ## Permissions
 

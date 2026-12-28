@@ -1,6 +1,6 @@
-# Environment Manager Configuration
+# Site Transfer Configuration
 
-All options live under the `UMBFY:EnvironmentManager` section. Configure them in `appsettings.json`, an
+All options live under the `UMBFY:SiteTransfer` section. Configure them in `appsettings.json`, an
 environment-specific override file, user secrets, or environment variables.
 
 ## Minimum configuration
@@ -8,7 +8,7 @@ environment-specific override file, user secrets, or environment variables.
 ```json
 {
   "UMBFY": {
-    "EnvironmentManager": {
+    "SiteTransfer": {
       "Enabled": true,
       "LocalIdentity": "ENV-LOCAL-001",
       "LocalEnvironmentType": "Local",
@@ -23,16 +23,16 @@ environment-specific override file, user secrets, or environment variables.
 Environment-variable form uses the standard .NET double-underscore separator:
 
 ```bash
-UMBFY__EnvironmentManager__LocalIdentity=ENV-PROD-001
-UMBFY__EnvironmentManager__LocalEnvironmentType=Production
-UMBFY__EnvironmentManager__RemoteApiKey=<secret>
+UMBFY__SiteTransfer__LocalIdentity=ENV-PROD-001
+UMBFY__SiteTransfer__LocalEnvironmentType=Production
+UMBFY__SiteTransfer__RemoteApiKey=<secret>
 ```
 
 ## Options
 
 ### `Enabled`
 
-Whether Environment Manager is active on this site.
+Whether Site Transfer is active on this site.
 
 ### `LocalIdentity`
 
@@ -91,7 +91,7 @@ Each environment gets its own identity and type. A typical set:
     ```json
     {
       "UMBFY": {
-        "EnvironmentManager": {
+        "SiteTransfer": {
           "Enabled": true,
           "LocalIdentity": "ENV-LOCAL-001",
           "LocalEnvironmentType": "Local",
@@ -106,7 +106,7 @@ Each environment gets its own identity and type. A typical set:
     ```json
     {
       "UMBFY": {
-        "EnvironmentManager": {
+        "SiteTransfer": {
           "Enabled": true,
           "LocalIdentity": "ENV-STAGING-001",
           "LocalEnvironmentType": "Staging",
@@ -121,7 +121,7 @@ Each environment gets its own identity and type. A typical set:
     ```json
     {
       "UMBFY": {
-        "EnvironmentManager": {
+        "SiteTransfer": {
           "Enabled": true,
           "LocalIdentity": "ENV-PROD-001",
           "LocalEnvironmentType": "Production",
@@ -137,11 +137,11 @@ In each case `RemoteApiKey` comes from secrets, not from the file.
 
 | Concern | Value |
 | --- | --- |
-| Options section | `UMBFY:EnvironmentManager` |
-| Alias prefix | `UMBFY.EnvironmentManager.` |
-| App_Plugins folder | `/App_Plugins/UMBFY.EnvironmentManager/` |
-| Management API prefix | `umbfy/environment-manager` |
-| Remote protocol | `/umbraco/umbfy/environment-manager/v1/*` |
+| Options section | `UMBFY:SiteTransfer` |
+| Alias prefix | `UMBFY.SiteTransfer.` |
+| App_Plugins folder | `/App_Plugins/UMBFY.SiteTransfer/` |
+| Management API prefix | `umbfy/site-transfer` |
+| Remote protocol | `/umbraco/umbfy/site-transfer/v1/*` |
 | Protocol version | `1` |
 
 ## Licensing

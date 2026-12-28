@@ -1,7 +1,31 @@
-# Supported Umbraco Versions
+# Requirements
 
-Support is declared per package and release.
+Every UMBFY package on NuGet has the same requirements:
 
-Before installing a package, check its package documentation, NuGet metadata, and Marketplace listing for the supported Umbraco versions.
+| Requirement | Supported |
+| --- | --- |
+| Umbraco CMS | 17.x and 18.x |
+| .NET | 10 |
+| Node.js | Not needed |
 
-Current package guides should always state the supported major versions explicitly.
+!!! warning "Umbraco 19 is not supported yet"
+    The packages accept Umbraco versions from 17.0.0 up to, but not including, 19.0.0.
+
+For what Umbraco itself needs, such as the database and hosting, see Umbraco's own
+[requirements](https://docs.umbraco.com/umbraco-cms/get-started/installation/requirements).
+
+## Find the latest version
+
+| Package | On NuGet |
+| --- | --- |
+| Hub | [UMBFY.Umbraco.Hub](https://www.nuget.org/packages/UMBFY.Umbraco.Hub) |
+| Starter Kit | [UMBFY.Umbraco.StarterKit](https://www.nuget.org/packages/UMBFY.Umbraco.StarterKit) (pre-release) |
+| Content Guard | [UMBFY.Umbraco.ContentGuard](https://www.nuget.org/packages/UMBFY.Umbraco.ContentGuard) |
+| Collaboration | [UMBFY.Umbraco.Collaboration](https://www.nuget.org/packages/UMBFY.Umbraco.Collaboration) |
+| Property Rules | [UMBFY.Umbraco.PropertyRules](https://www.nuget.org/packages/UMBFY.Umbraco.PropertyRules) |
+| Media Order | [UMBFY.Umbraco.MediaOrder](https://www.nuget.org/packages/UMBFY.Umbraco.MediaOrder) |
+
+## Next
+
+- [Installation](installation.md)
+- [Compatibility](../shared/compatibility.md)

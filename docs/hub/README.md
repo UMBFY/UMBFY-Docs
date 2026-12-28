@@ -1,3 +1,7 @@
+---
+title: Hub
+---
+
 <section class="umbfy-product-hero">
   <span class="umbfy-product-hero__eyebrow">UMBFY PACKAGE · ECOSYSTEM HOME</span>
   <h1>Hub</h1>
@@ -13,6 +17,9 @@
     <a class="umbfy-btn umbfy-btn--ghost" href="quick-start/">5-minute quick start</a>
   </div>
 </section>
+
+!!! note "Which packages install Hub"
+    Starter Kit installs Hub for you. The current releases of the other packages work without it.
 
 ## Start here
 

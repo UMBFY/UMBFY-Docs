@@ -4,7 +4,7 @@
 
 **When to use it.** After a failed execution, or after [verification](verification.md) reports a mismatch.
 
-**Where to find it.** The deployment record for the run, under **Environment Manager → Activity**.
+**Where to find it.** The deployment record for the run, under **Site Transfer → Activity**.
 
 **Edition.** Professional and above.
 
@@ -28,8 +28,8 @@ the moment you are recovering is the moment you least want an unaudited change.
 
 ## What recovery can and cannot reach
 
-Recovery covers **supported managed schema** — the schema types Environment Manager promotes, as created or
-modified by Environment Manager.
+Recovery covers **supported managed schema** — the schema types Site Transfer promotes, as created or
+modified by Site Transfer.
 
 It is not a database restore and it is not a general undo. Specifically it does not:
 
