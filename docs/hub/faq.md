@@ -1,8 +1,9 @@
 # Hub FAQ
 
 **Do I have to install Hub separately?**
-Usually not. Every UMBFY package depends on Hub, so installing any one of them installs Hub. Install it directly
-only if you want the UMBFY section before any feature package is in place.
+Not always. Some UMBFY packages install Hub as a dependency; others can be used without it. Check the package's
+installation guide. Install Hub directly if you want its Backoffice section before installing a package that
+integrates with it.
 
 **Why can't I see the UMBFY section?**
 It has not been granted to your user group. **Users → Groups →** your group **→ Sections →** tick **UMBFY**. This

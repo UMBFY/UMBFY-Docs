@@ -35,7 +35,7 @@ Each entry links to the place where you fix it.
 
 ## 4. Review installed packages
 
-Open **Packages**. You get one card per installed UMBFY package showing:
+Open **Packages**. Hub-integrated UMBFY packages appear here with:
 
 - current status
 - installed version, and whether an update is available
@@ -48,7 +48,7 @@ If a package you installed is missing from this list, see [Troubleshooting](trou
 
 ## 5. Find a package's own settings
 
-Open **Settings**. Every package that exposes configuration is listed with an **Open settings** action that takes
+Open **Settings**. Each Hub-integrated package that exposes configuration is listed with an **Open settings** action that takes
 you straight to it, so you do not have to remember which section a given package put its settings in.
 
 The same page carries **About this installation** — Hub version, package count, connected account and installation
@@ -74,4 +74,5 @@ See [Support and Feedback](support-and-feedback.md).
 
 - [Dashboard](dashboard.md) — each tile and attention state in detail
 - [Configuration](configuration.md) — the three optional settings and when to change them
+- [Tutorials](tutorials/README.md) — review package health and resolve an alert
 - [FAQ](faq.md)

@@ -1,12 +1,12 @@
 <section class="umbfy-product-hero">
   <span class="umbfy-product-hero__eyebrow">UMBFY PACKAGE · ECOSYSTEM HOME</span>
   <h1>Hub</h1>
-  <p>The shared UMBFY home in the Umbraco Backoffice. Every UMBFY package registers itself with Hub, so one section tells you what is installed, what needs attention, what has an update available, and the state of your UMBFY account.</p>
+  <p>The shared UMBFY home in the Umbraco Backoffice. UMBFY packages that integrate with Hub appear in one section, so you can review their status, updates, settings, and your UMBFY account.</p>
   <div class="umbfy-product-meta">
     <span>Umbraco 17</span>
     <span>Umbraco 18</span>
     <span>Backoffice integrated</span>
-    <span>Installed with every package</span>
+    <span>Shared Backoffice home</span>
   </div>
   <div class="umbfy-actions">
     <a class="umbfy-btn umbfy-btn--primary" href="installation/">Install Hub</a>
@@ -33,20 +33,23 @@
     <strong>Troubleshooting</strong>
     <span>Missing section, packages not listed, everything reading "Not checked".</span>
   </a>
+  <a class="umbfy-doc-card" href="tutorials/">
+    <strong>Tutorials</strong>
+    <span>Review package health and follow up on an alert.</span>
+  </a>
 </div>
 
-## You rarely install Hub on purpose
+## Hub and other packages
 
-Every UMBFY package depends on Hub, so installing any one of them installs Hub. You install it directly only when
-you want the UMBFY section before any feature package is in place.
-
-Because Hub is a dependency of the others, it is also the package to **uninstall last**.
+Hub provides a shared Backoffice home for UMBFY packages, but package dependencies vary. Check the installation
+guide for each package to see whether it installs Hub automatically or works independently. If you install Hub
+directly, see [Installation](installation.md).
 
 ## What Hub gives you
 
 ### Dashboard
 
-Health, updates and account tiles, a **Needs attention** list, and every installed UMBFY package in one table.
+Health, updates and account tiles, a **Needs attention** list, and registered UMBFY packages in one table.
 The attention list surfaces errors, warnings, available updates, licence problems and a not-yet-connected account.
 
 [Read the Dashboard guide &rarr;](dashboard.md)
@@ -60,7 +63,7 @@ to that package's documentation. Packages with problems sort to the top.
 
 ### Settings
 
-Every package that exposes settings, each with an **Open settings** action, plus **About this installation** — Hub
+Settings exposed to Hub-integrated packages, each with an **Open settings** action, plus **About this installation** — Hub
 version, package count, connected account and installation id.
 
 [Read the Configuration guide &rarr;](configuration.md)

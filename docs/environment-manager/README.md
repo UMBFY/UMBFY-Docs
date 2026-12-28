@@ -178,6 +178,7 @@ hosting is often partial or blocked for multi-node.
   <a class="umbfy-doc-card" href="deployments/"><strong>Deployments</strong><span>History, filters and live progress.</span></a>
   <a class="umbfy-doc-card" href="editions-and-licensing/"><strong>Editions and Licensing</strong><span>What each edition includes and how sites are counted.</span></a>
   <a class="umbfy-doc-card" href="security/"><strong>Security</strong><span>API keys, HTTPS, permissions and the audit trail.</span></a>
+  <a class="umbfy-doc-card" href="tutorials/"><strong>Tutorials</strong><span>Promote schema safely to a Development environment.</span></a>
 </div>
 
 ## Support

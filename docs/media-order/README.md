@@ -172,6 +172,7 @@ and only contain items the user may see.
   <a class="umbfy-doc-card" href="smart-media-picker/"><strong>Smart Media Picker</strong><span>Upload from the content editor, native values preserved.</span></a>
   <a class="umbfy-doc-card" href="insights/"><strong>Insights</strong><span>Index health, metrics, largest files, CSV export.</span></a>
   <a class="umbfy-doc-card" href="permissions/"><strong>Permissions</strong><span>Start nodes, scoped totals and what exports contain.</span></a>
+  <a class="umbfy-doc-card" href="tutorials/"><strong>Tutorials</strong><span>Find and save a review list for large images.</span></a>
 </div>
 
 ## Support

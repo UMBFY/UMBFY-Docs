@@ -83,6 +83,7 @@ Steps 1&ndash;4 are **Free** edition capabilities. Steps 5&ndash;9 — plan, app
 
 ## Next
 
+- [Tutorials](tutorials/README.md) — promote a selected schema change to Development
 - [Promotion](promotion.md) — the full flow in detail, including Production acknowledgements
 - [Deployments](deployments.md) — history, filters and live progress
 - [Bootstrap](bootstrap.md) — for a near-empty destination, instead of difference-by-difference promotion

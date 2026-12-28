@@ -65,6 +65,7 @@ configuration gap.
 
 ## Next
 
+- [Tutorials](tutorials/README.md) — coordinate an edit with another editor
 - [Presence](presence.md) · [Editing Awareness](editing-awareness.md)
 - [Configuration](configuration.md)
 - [FAQ](faq.md)

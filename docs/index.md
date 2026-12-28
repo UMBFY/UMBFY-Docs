@@ -15,7 +15,7 @@ hide:
 </section>
 
 <section class="umbfy-stats" aria-label="UMBFY package documentation highlights">
-  <div><strong>5</strong><span>Package experiences</span></div>
+  <div><strong>7</strong><span>Package experiences</span></div>
   <div><strong>17 / 18</strong><span>Umbraco versions</span></div>
   <div><strong>1</strong><span>Documentation home</span></div>
 </section>
@@ -24,7 +24,7 @@ hide:
   <div class="umbfy-section__intro">
     <span class="umbfy-kicker">PACKAGES</span>
     <h2>Built around real editorial and operational workflows.</h2>
-    <p>Start with the package you use. Each area includes installation, configuration, feature guides, troubleshooting and practical tutorials.</p>
+    <p>Start with the package you use. Each area explains what it does and links to practical setup and feature guides.</p>
   </div>
 
   <div class="umbfy-package-grid">
@@ -71,6 +71,22 @@ hide:
       <h3>Environment Manager</h3>
       <p>Compare, plan, approve, promote and verify Umbraco schema between environments.</p>
       <div class="umbfy-tags"><span>Compare</span><span>Promotion</span><span>Verification</span><span>Recovery</span></div>
+      <span class="umbfy-link">View documentation <b>→</b></span>
+    </a>
+
+    <a class="umbfy-package-card" href="starter-kit/">
+      <div class="umbfy-package-card__top"><span class="umbfy-package-number">06</span></div>
+      <h3>Starter Kit</h3>
+      <p>Build Umbraco websites with starter sites, themes, and reusable Block Grid components.</p>
+      <div class="umbfy-tags"><span>Starter sites</span><span>Themes</span><span>Block Grid</span></div>
+      <span class="umbfy-link">View documentation <b>→</b></span>
+    </a>
+
+    <a class="umbfy-package-card" href="property-rules/">
+      <div class="umbfy-package-card__top"><span class="umbfy-package-number">07</span></div>
+      <h3>Property Rules</h3>
+      <p>Show, require, or adjust editing for properties based on other property values.</p>
+      <div class="umbfy-tags"><span>Conditional behavior</span><span>Rule authoring</span><span>Publish validation</span></div>
       <span class="umbfy-link">View documentation <b>→</b></span>
     </a>
   </div>

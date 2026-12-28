@@ -10,7 +10,7 @@
 | Options section | `UMBFY:ContentGuard` |
 | Node.js | Not required — compiled assets ship in the package |
 
-Installing Content Guard also installs [Hub](../hub/README.md), which every UMBFY package depends on.
+Installing Content Guard also installs [Hub](../hub/README.md) as a dependency.
 
 See [Supported Umbraco versions](../getting-started/supported-umbraco-versions.md) and
 [Compatibility](../shared/compatibility.md) before installing or upgrading.

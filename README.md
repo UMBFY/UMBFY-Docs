@@ -4,9 +4,15 @@ Public documentation, guides, tutorials, support, and issue tracking for UMBFY U
 
 **Official documentation:** https://docs.umbfy.com
 
-UMBFY packages are designed to improve editorial safety, collaboration, media workflows, and enterprise Umbraco operations.
+UMBFY packages support website building, editorial safety, collaboration, media workflows, and Umbraco operations.
 
 ## Packages
+
+### UMBFY Hub
+
+The shared Backoffice home for UMBFY package status, settings, and account information.
+
+[Documentation](https://docs.umbfy.com/hub/)
 
 ### UMBFY Content Guard
 
@@ -36,6 +42,24 @@ Realtime editing awareness and collaboration features for Umbraco Backoffice tea
 Improve media-library sorting, organization, metadata visibility, and upload workflows.
 
 [Documentation](https://docs.umbfy.com/media-order/)
+
+### UMBFY Environment Manager
+
+Compare Umbraco schema between environments and use guided promotion, verification, and recovery workflows.
+
+[Documentation](https://docs.umbfy.com/environment-manager/)
+
+### UMBFY Starter Kit
+
+Build Umbraco websites with starter sites, themes, and reusable Block Grid components.
+
+[Documentation](https://docs.umbfy.com/starter-kit/)
+
+### UMBFY Property Rules
+
+Configure conditional property behavior, including visibility, editing, and publish-time required-field validation.
+
+[Documentation](https://docs.umbfy.com/property-rules/)
 
 ## Documentation
 
