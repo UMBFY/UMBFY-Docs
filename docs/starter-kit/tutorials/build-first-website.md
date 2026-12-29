@@ -36,7 +36,7 @@ Then choose a theme. The recommended one is already selected, and you can change
 ![The name and domain fields, with localhost:5018 as the domain](../../assets/starter-kit/first-website-name.webp)
 
 !!! warning "Do not leave Domain empty"
-    In version 1.0.0-rc.2 the home address shows **Page not found** when the website has no domain. If you already
+    In version 1.0.0-rc.3 the home address shows **Page not found** when the website has no domain. If you already
     created it, see [The home page shows Page not found](#the-home-page-shows-page-not-found).
 
 ## 3. Create it
