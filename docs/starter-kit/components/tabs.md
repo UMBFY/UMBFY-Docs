@@ -95,7 +95,7 @@ A centred switch of equal options in a track, like a toggle. Best for two to fou
 | Field | What it does |
 | --- | --- |
 | Heading | The title of the block. Optional. |
-| Items | Each tab has a **Tab Label**, **Icon**, **Panel Content**, **Image**, **Buttons** and an **Anchor Id**. |
+| Items | Each tab has a **Tab Label**, **Icon**, **Panel Content**, **Image**, **Image Alt Text**, **Buttons** and an **Anchor Id**. **Image Alt Text** describes the image for screen readers; empty uses the media item's alt text. |
 | Open Tab | The number of the tab that is open first. A link to a tab's Anchor Id opens that tab instead. |
 | Buttons | Optional [buttons](buttons.md) under the block. |
 

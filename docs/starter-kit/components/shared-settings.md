@@ -28,6 +28,25 @@ Most components have the same extra fields and settings. They are explained here
 | Advanced | CSS Class | Adds your own class names. |
 | Advanced | Heading override, Intro text override | Change the text style of this block only. Usually left empty. |
 
+Some blocks have more settings. Each component page lists them.
+
+## Settings of one item
+
+In **Cards**, **Features**, **Testimonials**, **Statistics** and **Pricing**, each item (a card, a feature, a quote, a
+figure or a plan) has settings of its own. Open the block, then select **Edit settings** (the gear) on the item. Leave
+them empty and the item follows the block.
+
+| Tab | Setting | What it does |
+| --- | --- | --- |
+| Design | Background | Colour scheme, gradient or photo of this item only. Empty: the item follows the block. |
+| Design | Feature style, Quote style, Statistic style, Plan style | Look, corners, shadow, border, padding and hover of this item only. |
+| Design | Title Style | Heading level and look of the title. The default is Heading 3. |
+| Design | Text Style | Look of the description. |
+| Layout | Width | Columns the item spans on a desktop: 1, 2 or 3, never more than the grid has. |
+| Responsive | Visibility | Hides the item on phones or tablets. It keeps its place in the grid and its content. |
+
+Cards have more choices; see [Cards](cards.md#settings-of-one-card).
+
 ## Tips and accessibility
 
 - **Change your theme first.** It keeps every page the same. Use these settings for exceptions.

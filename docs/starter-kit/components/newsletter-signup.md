@@ -79,7 +79,7 @@ A full-width band in your brand colour.
 
 </div>
 
-!!! warning "Known issue in 1.0.0-rc.1"
+!!! warning "Known issue in 1.0.0-rc.2"
     In a theme with a dark brand colour, the small text above the heading can't be read in this style, and the heading has low contrast. Leave the small text empty, or choose another style.
 
 ## Content

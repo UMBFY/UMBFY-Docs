@@ -121,6 +121,8 @@ Heading, introduction and buttons beside a two-column block of figures.
 
 The other settings, such as background, width and spacing, are the same for every block. See [settings every component has](shared-settings.md).
 
+Each figure also has settings of its own, such as its background, width and visibility. See [settings of one item](shared-settings.md#settings-of-one-item).
+
 ## Tips and accessibility
 
 - **Use figures you can prove.**

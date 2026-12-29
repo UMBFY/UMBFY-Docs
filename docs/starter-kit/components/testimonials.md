@@ -144,6 +144,8 @@ No cards: quotes with an accent line, in columns.
 
 Background, width, spacing and the other settings are the same for every block. See [settings every component has](shared-settings.md).
 
+Each quote also has settings of its own, such as its background, width and visibility. See [settings of one item](shared-settings.md#settings-of-one-item).
+
 ## Tips and accessibility
 
 - **Use real quotes**, with permission.

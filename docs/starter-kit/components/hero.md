@@ -84,7 +84,7 @@ Text over a photo, which is darkened so the text stays readable.
 </div>
 
 !!! warning "The photo repeats on wide screens"
-    In version 1.0.0-rc.1, a photo that is narrower than the screen repeats at the side. To avoid it:
+    In version 1.0.0-rc.2, a photo that is narrower than the screen repeats at the side. To avoid it:
 
     1. Open **Settings → Design → Background** and select **Image**.
     2. Choose the same photo.
@@ -176,7 +176,7 @@ Add the form in **Content → Form**. Without one, the media is shown instead.
 | Description | A short text below the heading. |
 | Supporting Text | An extra line of text. Optional. |
 | Media | One image, video file, YouTube video or Vimeo video. |
-| Form | A contact form or newsletter signup. Shown only in **Split with Form**. |
+| Form | A contact form or newsletter signup. Shown only in **Split with Form**. Its fields and settings are the same as the [Contact Form](contact-form.md) and [Newsletter Signup](newsletter-signup.md) blocks. |
 | Buttons | Up to three buttons. |
 
 ## Settings

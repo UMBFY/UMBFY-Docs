@@ -112,7 +112,7 @@ No cards: plans in columns divided by lines, the highlighted plan marked with an
 | Field | What it does |
 | --- | --- |
 | Heading | The title of the block. Optional. |
-| Plans | Up to six. Each has a **Plan Name**, **Description**, **Price**, **Currency**, **Billing Period**, **Yearly Price**, **Features**, **Badge**, **Buttons** and **Highlight This Plan**. **Price Text** replaces the price, for example "On request". |
+| Plans | Up to six. Each has a **Plan Name**, **Description**, **Price**, **Currency**, **Billing Period**, **Yearly Price**, **Yearly Billing Period** (for example "per month, billed yearly"; empty uses the Billing Period), **Features**, **Badge**, **Buttons** and **Highlight This Plan**. **Price Text** replaces the price, for example "On request". |
 | Monthly Label, Yearly Label | The names on the switch. It appears only when a plan has a **Yearly Price**. |
 | Yearly Note | A highlight beside the yearly option, such as "Save 20%". |
 | Start on Yearly | Shows the yearly prices first. |
@@ -121,6 +121,8 @@ No cards: plans in columns divided by lines, the highlighted plan marked with an
 ## Settings
 
 Background, width, spacing and the other settings are the same for every block. See [settings every component has](shared-settings.md).
+
+Each plan also has settings of its own, such as its background, width and visibility. See [settings of one item](shared-settings.md#settings-of-one-item).
 
 ## Tips and accessibility
 

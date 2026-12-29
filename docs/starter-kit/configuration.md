@@ -14,6 +14,30 @@ layout in the Backoffice.
 Each website has its own settings. For theme controls, see [Themes and Block Grid](themes-and-block-grid.md); for
 starter site creation, see [Starter Sites](starter-sites.md).
 
+## Backoffice branding
+
+With Starter Kit installed, the Umbraco login screen and the backoffice header show the UMBFY logo and login picture.
+This comes from the UMBFY Hub, which Starter Kit installs with it.
+
+| You want | Set |
+| --- | --- |
+| Umbraco's own login screen and logo | `UMBFY:Hub:Branding:Enabled` to `false` |
+| Your client's logo, with the rest UMBFY | Umbraco's own `Umbraco:CMS:Content:BackOfficeLogo` (and `LoginLogoImage`, `LoginBackgroundImage`). Your value always wins. |
+
+```json
+{
+  "UMBFY": {
+    "Hub": {
+      "Branding": {
+        "Enabled": false
+      }
+    }
+  }
+}
+```
+
+Restart the site after changing it.
+
 ## Component schema options
 
 The current package documentation shows these host-level options under `UMBFY:StarterKit`:

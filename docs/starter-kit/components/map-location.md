@@ -104,7 +104,7 @@ Just the heading and the map.
 
 </div>
 
-### After the visitor loads the map
+## After the visitor loads the map
 
 With **Click to load**, visitors first see a button. This is the map after they select it.
 

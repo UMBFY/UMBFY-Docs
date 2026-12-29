@@ -15,7 +15,7 @@ Creating a site requires an administrator.
    - **Local Business**
    - **Consultant & Professional Services**
 3. Choose a theme and enter the site name. In **Domain**, enter the address you use now, such as `localhost:5018`.
-   Without a domain, the home address shows **Page not found** in version 1.0.0-rc.1.
+   Without a domain, the home address shows **Page not found** in version 1.0.0-rc.2.
 4. Select **Create website**.
 5. Open the new Home item and review the generated pages, navigation, header, footer, and content.
 6. Replace sample text and illustrations with your own content, then publish changes as needed.
