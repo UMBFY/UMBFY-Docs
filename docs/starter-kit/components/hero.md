@@ -84,7 +84,7 @@ Text over a photo, which is darkened so the text stays readable.
 </div>
 
 !!! warning "The photo repeats on wide screens"
-    In version 1.0.0-rc.2, a photo that is narrower than the screen repeats at the side. To avoid it:
+    In version 1.0.0-rc.3, a photo that is narrower than the screen repeats at the side. To avoid it:
 
     1. Open **Settings → Design → Background** and select **Image**.
     2. Choose the same photo.

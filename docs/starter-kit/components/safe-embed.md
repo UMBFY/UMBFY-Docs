@@ -16,7 +16,7 @@ A booking calendar, form or other tool from an approved provider, such as Calend
 4. On the **Settings** tab, choose a **Style**.
 5. Select **Create**, then **Save and publish**.
 
-!!! warning "Known issue in 1.0.0-rc.2"
+!!! warning "Known issue in 1.0.0-rc.3"
     On a phone, the top and bottom of the box shown before loading can be cut off with the 16:9 size. Choose a fixed height under **Size**.
 
 ## Styles

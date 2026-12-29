@@ -10,7 +10,7 @@ No. You can create a website yourself and use the Getting Started checklist, the
 
 ## Do I need to assign a domain before I start editing?
 
-You can edit without one, but in version 1.0.0-rc.2 the home address shows **Page not found** until the website has a
+You can edit without one, but in version 1.0.0-rc.3 the home address shows **Page not found** until the website has a
 domain. While you build, use your local address, such as `localhost:5018`. Umbraco accepts a name with a port, but not an
 IP address such as `127.0.0.1:5018`. Add the real domain before you go live. See
 [Build your first website](tutorials/build-first-website.md#the-home-page-shows-page-not-found).
