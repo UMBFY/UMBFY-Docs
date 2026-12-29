@@ -142,6 +142,24 @@ A tiled layout: a large lead card, a wide card and smaller tiles, repeating ever
 
 The other settings, such as background, width and spacing, are the same for every block. See [settings every component has](shared-settings.md).
 
+### Settings of one card
+
+Each card has settings of its own: open the block, then select **Edit settings** (the gear) on the card. Empty
+settings follow the block's **Style**.
+
+| Tab | Setting | What it does |
+| --- | --- | --- |
+| Design | Card type | How the card is built: **Standard** (image, then text), **Icon** (icon instead of an image), **Image** (large image, short text), **Image behind** (text on the photo), **Featured** (stands out in the grid), **Horizontal** (image beside the text) or **Minimal** (text only, no panel). |
+| Design | Background | Colour scheme, gradient or photo of this card only. |
+| Design | Card style | Look, corners, shadow, border, padding and hover of this card only. |
+| Design | Title style | Heading level and look of the title. The default is Heading 3. |
+| Design | Text style | Look of the description. |
+| Layout | Image position | **Top**, **Left**, **Right** or **Behind text**. Left and Right need a card about 28rem wide or more (two columns or fewer on a desktop); narrower cards show the image on top. |
+| Layout | Image shape | **Auto** (the grid's shape), **Wide** (16:9), **Cinema** (21:9), **Photo** (3:2), **Classic** (4:3), **Square** (1:1) or **Portrait** (3:4). |
+| Layout | Width | Columns the card spans on a desktop: 1, 2 or 3. Tablets and phones show full-width cards. |
+| Layout | Height | 1 or 2 rows on a desktop, for bento layouts. |
+| Responsive | Visibility | Hides the card on phones or tablets. It keeps its place in the grid and its content. |
+
 ## Tips and accessibility
 
 - **Use pictures of the same shape.**

@@ -47,9 +47,11 @@ No fonts are downloaded from other companies.
 2. On the **General** tab, under **Based on**, select **Launch**.
 3. Select **Save and publish**.
 
-### Finish the design
+### If you used 1.0.0-rc.1
 
-In 1.0.0-rc.1, saving a theme in the editor keeps its colours and fonts, but loses the choices below. This also happens to the theme of a new website, the first time you save it. The choices look selected, but they are not saved. Select each one again, then publish. You only need to do this once per theme.
+From 1.0.0-rc.2, saving a theme keeps every choice. In 1.0.0-rc.1, saving a theme in the editor lost the choices
+below, and the upgrade cannot bring back a choice that was already lost. If you saved this theme on rc.1, open it,
+check these choices, select any that are wrong, then publish.
 
 | Tab | Setting | Choose |
 | --- | --- | --- |

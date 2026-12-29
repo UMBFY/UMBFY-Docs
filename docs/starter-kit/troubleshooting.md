@@ -8,6 +8,7 @@ Use this page for common setup and editing issues. For site-specific workflow de
 | The home address shows **Page not found** on a new website | The website has no domain. See [the fix](tutorials/build-first-website.md#the-home-page-shows-page-not-found). |
 | The website shown at a domain is not the site you just created | Confirm the hostname is assigned to the intended Home item or site settings. See [Starter Sites](starter-sites.md). |
 | A page has no styled Starter Kit components | Confirm the site has a published theme selected. If the site uses custom templates, ask the site developer to verify Starter Kit's rendering assets are included. |
+| The login screen shows broken images | The site was started with `dotnet run`. See the [known issue](installation.md#5-sign-in). |
 | Starter Kit sections do not appear in the Backoffice after installation | Confirm the site restarted after package installation and review the Umbraco startup log for schema or package-loading errors. |
 
 ## Related

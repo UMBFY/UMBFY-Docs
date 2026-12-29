@@ -5,11 +5,12 @@ Six more designs for your theme. They are not on the Starter Sites screen, but y
 ## Use one of these designs
 
 1. Open **Content → Global Configuration → your website → Designs** and open your theme.
-2. On the **General** tab, under **Based on**, select the design.
-3. Set the choices listed with that design below.
-4. Select **Save and publish**.
+2. On the **General** tab, under **Based on**, select the design. If your theme has values of its own, a dialog asks
+   whether to keep them; see [Pick another design](README.md#pick-another-design-or-palette).
+3. Select **Save and publish**.
 
-In 1.0.0-rc.1, selecting a design saves its colours and fonts, but not the other choices. They look selected already, so select each one again. Do this each time you select another design.
+The choices listed with each design below are what it sets. In 1.0.0-rc.1, selecting a design saved only its colours
+and fonts; if you did that on rc.1, check these choices and select any that are wrong.
 
 The button choices are at the bottom of **Base button**, under **Every button on the site**. In **Base heading** and **Base button**, select **Save** before you close the panel.
 

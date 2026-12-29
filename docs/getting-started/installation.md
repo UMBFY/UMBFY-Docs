@@ -25,7 +25,7 @@ do not need Node.js.
 
 !!! note "Pre-release versions"
     NuGet skips pre-releases unless you name the version, for example
-    `dotnet add package UMBFY.Umbraco.StarterKit --version 1.0.0-rc.1`.
+    `dotnet add package UMBFY.Umbraco.StarterKit --version 1.0.0-rc.2`.
 
 ## Choose a package
 

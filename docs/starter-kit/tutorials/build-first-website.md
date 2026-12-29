@@ -36,7 +36,7 @@ Then choose a theme. The recommended one is already selected, and you can change
 ![The name and domain fields, with localhost:5018 as the domain](../../assets/starter-kit/first-website-name.webp)
 
 !!! warning "Do not leave Domain empty"
-    In version 1.0.0-rc.1 the home address shows **Page not found** when the website has no domain. If you already
+    In version 1.0.0-rc.2 the home address shows **Page not found** when the website has no domain. If you already
     created it, see [The home page shows Page not found](#the-home-page-shows-page-not-found).
 
 ## 3. Create it
@@ -55,10 +55,6 @@ Start with these two:
 - **Company name and logo:** **Global Configuration → your website → Company**.
 - **Colours:** **Global Configuration → your website → Designs → your theme → Colours**. Open a palette, select
   **Use this palette**, then **Save and publish**.
-
-!!! warning "Known issue in 1.0.0-rc.1"
-    The first time you save a theme, it can lose its corners, shadows and similar choices. See
-    [Change a theme](../themes/README.md#change-a-theme).
 
 ## 5. Change the home page
 

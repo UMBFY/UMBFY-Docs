@@ -114,6 +114,10 @@ Text in a tinted panel with an accent edge, for notices and key messages.
 
 ## Settings
 
+| Setting | What it does |
+| --- | --- |
+| Body text override | On the **Advanced** tab. Changes the look of the body text in this block only. Usually left empty: body text follows the theme (**Headings → Body**) and the block's **Section style**. |
+
 Background, width, spacing and the other settings are the same for every block. See [settings every component has](shared-settings.md).
 
 ## Tips and accessibility

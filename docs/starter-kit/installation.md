@@ -41,7 +41,7 @@ cd MyWebsite
 ### 2. Add Starter Kit
 
 ```bash
-dotnet add package UMBFY.Umbraco.StarterKit --version 1.0.0-rc.1
+dotnet add package UMBFY.Umbraco.StarterKit --version 1.0.0-rc.2
 ```
 
 Starter Kit is a release candidate, so you have to name the version.
@@ -68,6 +68,20 @@ that is finished, the site shows an **Updating** page.
 
 Open the `https://` address from the terminal and add `/umbraco`. Sign in with the email and password from step 1.
 
+The login screen and the backoffice header show the UMBFY logo. Starter Kit turns this on; see
+[Configuration](configuration.md#backoffice-branding) to keep Umbraco's own look or use your client's logo.
+
+!!! warning "Known issue in 1.0.0-rc.2: login images missing with `dotnet run`"
+    When you start the site with `dotnet run`, the login screen shows broken images instead of the UMBFY logo and
+    picture. A published site (`dotnet publish`), which is how you deploy, shows them correctly. Until a fix is
+    released, you can start the site with the images switched off:
+
+    ```bash
+    UMBFY__Hub__Branding__Enabled=false dotnet run
+    ```
+
+    On Windows PowerShell, run `$env:UMBFY__Hub__Branding__Enabled="false"` first, then `dotnet run`.
+
 The **Content** section opens on **Starter Sites**:
 
 ![The Starter Sites tab in the Content section, with five starter sites to choose from](../assets/starter-kit/starter-sites.jpg)
@@ -79,7 +93,7 @@ The **Content** section opens on **Starter Sites**:
 3. Run this in the folder of the site's `.csproj` file:
 
     ```bash
-    dotnet add package UMBFY.Umbraco.StarterKit --version 1.0.0-rc.1
+    dotnet add package UMBFY.Umbraco.StarterKit --version 1.0.0-rc.2
     ```
 
 4. Start the site. Visitors see an **Updating** page while the content types are added, so choose a quiet moment on a
@@ -100,11 +114,12 @@ it automatically.
 
 | What you see | What to do |
 | --- | --- |
-| `There are no stable versions available` | Add `--version 1.0.0-rc.1` to the command. |
+| `There are no stable versions available` | Add `--version 1.0.0-rc.2` to the command. |
 | `NU1107: Version conflict detected for Umbraco.Cms.Core` | The site runs Umbraco 19. Create it with the Umbraco 17 or 18 template. |
 | `NU1008: ... cannot define a value for Version` | The project keeps its versions in `Directory.Packages.props`. Use `dotnet add package` instead of editing the `.csproj` file. |
 | `This server only accepts HTTPS requests` | Open the `https://` address of the site, not the `http://` one. |
 | The site keeps showing **Updating** | Look for errors in the log files in `umbraco/Logs`. |
+| The login screen shows broken images | You started the site with `dotnet run`. See the known issue under [Sign in](#5-sign-in). |
 
 More help: [Troubleshooting](troubleshooting.md).
 

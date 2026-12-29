@@ -108,6 +108,8 @@ The first feature leads in a highlighted panel, the rest around it.
 
 The other settings, such as background, width and spacing, are the same for every block. See [settings every component has](shared-settings.md).
 
+Each feature also has settings of its own, such as its background, width and visibility. See [settings of one item](shared-settings.md#settings-of-one-item).
+
 ## Tips and accessibility
 
 - **Use the same length for every description**, so the rows line up.
