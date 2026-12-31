@@ -37,7 +37,7 @@ Open **Content → Global Configuration → your website → Designs** and open 
 | Buttons | The look of your buttons, and extra button styles. |
 | Sections | Ready sets of colours and spacing for blocks. |
 | Effects | Corners, borders, shadows and movement. |
-| Advanced | Logo size, custom CSS and JavaScript. |
+| Advanced | Logo size, custom CSS and JavaScript. See [Customise CSS and Views](../customise-css-and-views.md). |
 
 ### Colours
 

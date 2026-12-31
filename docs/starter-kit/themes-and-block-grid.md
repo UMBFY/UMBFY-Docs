@@ -27,12 +27,13 @@ content; add components within the layout's available areas.
 
 - The Backoffice shows saved content; publish changes before expecting them on the live site.
 - A page can use its own theme while child pages inherit it unless they select another theme.
-- Starter Kit can also be used with an existing site's templates; integrating its rendering helpers is a developer
-  task and is outside this editor guide.
+- To change the CSS or the Razor views beyond what the theme offers, see
+  [Customise CSS and Views](customise-css-and-views.md).
 
 ## Related guides
 
 - [Components](components/README.md) — every block and style, with pictures.
 - [Themes](themes/README.md) — the ready themes, and how to change one.
+- [Customise CSS and Views](customise-css-and-views.md) — custom CSS, stylesheets, custom layouts and view overrides.
 - [Starter Sites](starter-sites.md) — begin with a complete editable website.
 - [Quick Start](quick-start.md) — the initial website setup checklist.
