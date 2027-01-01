@@ -133,6 +133,7 @@ nav:
           - Starter Sites: starter-kit/starter-sites.md
           - Themes and Block Grid: starter-kit/themes-and-block-grid.md
           - Configuration: starter-kit/configuration.md
+          - Customise CSS and Views: starter-kit/customise-css-and-views.md
       - Themes:
           - starter-kit/themes/README.md
           - Neutral: starter-kit/themes/neutral.md
